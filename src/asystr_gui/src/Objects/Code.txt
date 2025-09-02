@@ -1,0 +1,473 @@
+
+class IdentitySubscriber : public rclcpp::Node {
+
+public:
+
+    IdentitySubscriber()
+        : Node("identity"){
+        subscription_ = this->create_subscription<std_msgs::msg::String>(
+            "arm_identity", 10, std::bind(&IdentitySubscriber::topic_callback, this, std::placeholders::_1));
+
+//            RCLCPP_INFO(this->get_logger(), "In subscriber constructor");
+    }
+
+private:
+    void topic_callback(const std_msgs::msg::String::SharedPtr msg) {
+        {
+
+            MODEL_OBJECTS::ASYSTR_ID.tag = msg->data;
+            MODEL_OBJECTS::ASYSTR_ID.tag = msg->data;
+
+        }
+
+    }
+
+    rclcpp::Subscription<std_msgs::msg::String>::SharedPtr subscription_;
+};
+
+class RobotStateSubscriber : public rclcpp::Node {
+public:
+    RobotStateSubscriber()
+        : Node("robot_state_subscriber") {
+        // Initialize the subscriber
+        subscription_ = create_subscription<asystr2_interface::msg::RobotState>(
+            "/robot_state", 10,
+            std::bind(&RobotStateSubscriber::robotStateCallback, this, std::placeholders::_1));
+
+    }
+
+private:
+    void robotStateCallback(const asystr2_interface::msg::RobotState::SharedPtr msg) {
+
+        std::string robot_state = msg->arm_temporal.temporal_state;
+
+//            std::cout<<"Robot state: "<<robot_state;
+
+        MODEL_OBJECTS::flange_position_x.set_content(msg->arm_spatial.flange_pose.task_space_pose.x);
+        MODEL_OBJECTS::flange_position_y.set_content(msg->arm_spatial.flange_pose.task_space_pose.y);
+        MODEL_OBJECTS::flange_position_z.set_content(msg->arm_spatial.flange_pose.task_space_pose.z);
+
+        MODEL_OBJECTS::flange_orientation_x.set_content(msg->arm_spatial.flange_pose.task_space_pose.euler_angle_pose.roll*180/M_PI);
+        MODEL_OBJECTS::flange_orientation_y.set_content(msg->arm_spatial.flange_pose.task_space_pose.euler_angle_pose.pitch*180/M_PI);
+        MODEL_OBJECTS::flange_orientation_z.set_content(msg->arm_spatial.flange_pose.task_space_pose.euler_angle_pose.yaw*180/M_PI);
+
+        MODEL_OBJECTS::Joint1_Angle.set_content(msg->arm_spatial.flange_pose.joint_space_pose.j1.angle*180/M_PI);
+        MODEL_OBJECTS::Joint2_Angle.set_content(msg->arm_spatial.flange_pose.joint_space_pose.j2.angle*180/M_PI);
+         MODEL_OBJECTS::Joint3_Angle.set_content(msg->arm_spatial.flange_pose.joint_space_pose.j3.angle*180/M_PI);
+         MODEL_OBJECTS::Joint4_Angle.set_content(msg->arm_spatial.flange_pose.joint_space_pose.j4.angle*180/M_PI);
+         MODEL_OBJECTS::Joint5_Angle.set_content(msg->arm_spatial.flange_pose.joint_space_pose.j5.angle*180/M_PI);
+         MODEL_OBJECTS::Joint6_Angle.set_content(msg->arm_spatial.flange_pose.joint_space_pose.j6.angle*180/M_PI);
+
+        if(robot_state == "INITIALIZING"){
+           MODEL_OBJECTS::asystr_state_tree.setCurrentNode("Initializing");
+           MODEL_OBJECTS::asystr_state_tree.Tag = "Arm";
+        }
+
+        else if(robot_state == "READY"){
+            MODEL_OBJECTS::asystr_state_tree.setCurrentNode("Ready");
+            MODEL_OBJECTS::asystr_state_tree.Tag = "Arm";
+        }
+        else if(robot_state == "PAUSED"){
+            MODEL_OBJECTS::asystr_state_tree.setCurrentNode("Paused");
+            MODEL_OBJECTS::asystr_state_tree.Tag = "Arm";
+        }
+        else if(robot_state == "RUNNING"){
+
+            MODEL_OBJECTS::asystr_state_tree.setCurrentNode("Running");
+            MODEL_OBJECTS::asystr_state_tree.Tag = "Arm";
+        }
+        else if(robot_state == "FAULT"){
+            MODEL_OBJECTS::asystr_state_tree.setCurrentNode("Fault");
+            MODEL_OBJECTS::asystr_state_tree.Tag = "Arm";
+        }
+        else if(robot_state == "SHUTDOWN"){
+            MODEL_OBJECTS::asystr_state_tree.setCurrentNode("Shutdown");
+            MODEL_OBJECTS::asystr_state_tree.Tag = "Arm";
+        }
+
+    }
+
+    rclcpp::Subscription<asystr2_interface::msg::RobotState>::SharedPtr subscription_;
+};
+
+class RobotStatusSubscriber : public rclcpp::Node{
+
+public:
+
+    RobotStatusSubscriber(): Node("robot_status_subscriber"){
+
+        subscription_ = create_subscription<asystr2_interface::msg::RobotStatus>(
+            "/robot_status", 10,
+            std::bind(&RobotStatusSubscriber::robotStatusCallback, this, std::placeholders::_1));
+
+    }
+
+private:
+    void robotStatusCallback(const asystr2_interface::msg::RobotStatus::SharedPtr msg){
+
+        std::ofstream fout(COMMON_PATH);
+            if (!fout.is_open()) {
+//                    std::cerr << "Failed to open YAML file for writing!" << std::endl;
+                return;
+            }
+
+        YAML::Emitter emitter;
+        emitter << YAML::BeginMap;
+
+        emitter << "J1" << YAML::BeginSeq;
+
+        std::vector<std::pair<bool, std::string>> flagStrings_joint1 = {
+            {msg->joint_1_status.over_current_flag, "OverCurrent"},
+            {msg->joint_1_status.overvoltage_flag, "OverVoltage"},
+            {msg->joint_1_status.undervoltage_flag, "UnderVoltage"},
+            {msg->joint_1_status.tracking_error_flag, "TrackingError"},
+            {msg->joint_1_status.steady_state_error_flag, "SteadyStateError"},
+            {msg->joint_1_status.gate_driver_fault_flag, "GateDriverFault"},
+
+        };
+
+        for (const auto& flagString : flagStrings_joint1) {
+            if (flagString.first) {
+                emitter << flagString.second;
+            }
+        }
+
+        emitter << YAML::EndSeq;
+        emitter << YAML::Newline;
+
+        emitter << "J2" << YAML::BeginSeq;
+
+        std::vector<std::pair<bool, std::string>> flagStrings_joint2 = {
+            {msg->joint_2_status.over_current_flag, "OverCurrent"},
+            {msg->joint_2_status.overvoltage_flag, "OverVoltage"},
+            {msg->joint_2_status.undervoltage_flag, "UnderVoltage"},
+            {msg->joint_2_status.tracking_error_flag, "TrackingError"},
+            {msg->joint_2_status.steady_state_error_flag, "SteadyStateError"},
+            {msg->joint_2_status.gate_driver_fault_flag, "GateDriverFault"},
+
+        };
+
+        for (const auto& flagString : flagStrings_joint2) {
+            if (flagString.first) {
+                emitter << flagString.second;
+            }
+        }
+
+        emitter << YAML::EndSeq;
+        emitter << YAML::Newline;
+
+        emitter << "J3" << YAML::BeginSeq;
+
+        std::vector<std::pair<bool, std::string>> flagStrings_joint3 = {
+            {msg->joint_3_status.over_current_flag, "OverCurrent"},
+            {msg->joint_3_status.overvoltage_flag, "OverVoltage"},
+            {msg->joint_3_status.undervoltage_flag, "UnderVoltage"},
+            {msg->joint_3_status.tracking_error_flag, "TrackingError"},
+            {msg->joint_3_status.steady_state_error_flag, "SteadyStateError"},
+            {msg->joint_3_status.gate_driver_fault_flag, "GateDriverFault"},
+
+        };
+
+        for (const auto& flagString : flagStrings_joint3) {
+            if (flagString.first) {
+                emitter << flagString.second;
+            }
+        }
+
+        emitter << YAML::EndSeq;
+        emitter << YAML::Newline;
+
+        emitter << "J4" << YAML::BeginSeq;
+
+        std::vector<std::pair<bool, std::string>> flagStrings_joint4 = {
+            {msg->joint_4_status.over_current_flag, "OverCurrent"},
+            {msg->joint_4_status.overvoltage_flag, "OverVoltage"},
+            {msg->joint_4_status.undervoltage_flag, "UnderVoltage"},
+            {msg->joint_4_status.tracking_error_flag, "TrackingError"},
+            {msg->joint_4_status.steady_state_error_flag, "SteadyStateError"},
+            {msg->joint_4_status.gate_driver_fault_flag, "GateDriverFault"},
+
+        };
+
+        for (const auto& flagString : flagStrings_joint4) {
+            if (flagString.first) {
+                emitter << flagString.second;
+            }
+        }
+
+        emitter << YAML::EndSeq;
+        emitter << YAML::Newline;
+
+        emitter << "J5" << YAML::BeginSeq;
+
+        std::vector<std::pair<bool, std::string>> flagStrings_joint5 = {
+            {msg->joint_5_status.over_current_flag, "OverCurrent"},
+            {msg->joint_5_status.overvoltage_flag, "OverVoltage"},
+            {msg->joint_5_status.undervoltage_flag, "UnderVoltage"},
+            {msg->joint_5_status.tracking_error_flag, "TrackingError"},
+            {msg->joint_5_status.steady_state_error_flag, "SteadyStateError"},
+            {msg->joint_5_status.gate_driver_fault_flag, "GateDriverFault"},
+
+        };
+
+        for (const auto& flagString : flagStrings_joint5) {
+            if (flagString.first) {
+                emitter << flagString.second;
+            }
+        }
+
+        emitter << YAML::EndSeq;
+        emitter << YAML::Newline;
+
+        emitter << "J6" << YAML::BeginSeq;
+
+        std::vector<std::pair<bool, std::string>> flagStrings_joint6 = {
+            {msg->joint_6_status.over_current_flag, "OverCurrent"},
+            {msg->joint_6_status.overvoltage_flag, "OverVoltage"},
+            {msg->joint_6_status.undervoltage_flag, "UnderVoltage"},
+            {msg->joint_6_status.tracking_error_flag, "TrackingError"},
+            {msg->joint_6_status.steady_state_error_flag, "SteadyStateError"},
+            {msg->joint_6_status.gate_driver_fault_flag, "GateDriverFault"},
+
+        };
+
+        for (const auto& flagString : flagStrings_joint6) {
+            if (flagString.first) {
+                emitter << flagString.second;
+            }
+        }
+
+        emitter << YAML::EndSeq;
+        emitter << YAML::Newline;
+
+        emitter << YAML::EndMap;
+
+        fout << emitter.c_str();
+
+        fout.close();
+
+        MODEL_OBJECTS::joint_state_tree1.flag[0] = msg->joint_1_status.over_current_flag ||
+                                                      msg->joint_1_status.overvoltage_flag ||
+                                                      msg->joint_1_status.undervoltage_flag ||
+                                                      msg->joint_1_status.tracking_error_flag ||
+
+                                                      msg->joint_1_status.gate_driver_fault_flag;
+        MODEL_OBJECTS::joint_state_tree1.flag[1] = msg->joint_1_status.critical_joint_angle_flag;
+        MODEL_OBJECTS::joint_state_tree1.flag[2] = msg->joint_1_status.critical_temperature_flag;
+
+        MODEL_OBJECTS::joint_state_tree2.flag[0] = msg->joint_2_status.over_current_flag ||
+                                                      msg->joint_2_status.overvoltage_flag ||
+                                                      msg->joint_2_status.undervoltage_flag ||
+                                                      msg->joint_2_status.tracking_error_flag ||
+
+                                                      msg->joint_2_status.gate_driver_fault_flag;
+        MODEL_OBJECTS::joint_state_tree2.flag[1] = msg->joint_2_status.critical_joint_angle_flag;
+        MODEL_OBJECTS::joint_state_tree2.flag[2] = msg->joint_2_status.critical_temperature_flag;
+
+        MODEL_OBJECTS::joint_state_tree3.flag[0] = msg->joint_3_status.over_current_flag ||
+                                                      msg->joint_3_status.overvoltage_flag ||
+                                                      msg->joint_3_status.undervoltage_flag ||
+                                                      msg->joint_3_status.tracking_error_flag ||
+
+                                                      msg->joint_3_status.gate_driver_fault_flag;
+        MODEL_OBJECTS::joint_state_tree3.flag[1] = msg->joint_3_status.critical_joint_angle_flag;
+        MODEL_OBJECTS::joint_state_tree3.flag[2] = msg->joint_3_status.critical_temperature_flag;
+
+        MODEL_OBJECTS::joint_state_tree4.flag[0] = msg->joint_4_status.over_current_flag ||
+                                                      msg->joint_4_status.overvoltage_flag ||
+                                                      msg->joint_4_status.undervoltage_flag ||
+                                                      msg->joint_4_status.tracking_error_flag ||
+
+                                                      msg->joint_4_status.gate_driver_fault_flag;
+        MODEL_OBJECTS::joint_state_tree4.flag[1] = msg->joint_4_status.critical_joint_angle_flag;
+        MODEL_OBJECTS::joint_state_tree4.flag[2] = msg->joint_4_status.critical_temperature_flag;
+
+        MODEL_OBJECTS::joint_state_tree5.flag[0] = msg->joint_5_status.over_current_flag ||
+                                                      msg->joint_5_status.overvoltage_flag ||
+                                                      msg->joint_5_status.undervoltage_flag ||
+                                                      msg->joint_5_status.tracking_error_flag ||
+
+                                                      msg->joint_5_status.gate_driver_fault_flag;
+        MODEL_OBJECTS::joint_state_tree5.flag[1] = msg->joint_5_status.critical_joint_angle_flag;
+        MODEL_OBJECTS::joint_state_tree5.flag[2] = msg->joint_5_status.critical_temperature_flag;
+
+        MODEL_OBJECTS::joint_state_tree6.flag[0] = msg->joint_6_status.over_current_flag ||
+                                                      msg->joint_6_status.overvoltage_flag ||
+                                                      msg->joint_6_status.undervoltage_flag ||
+                                                      msg->joint_6_status.tracking_error_flag ||
+
+                                                      msg->joint_6_status.gate_driver_fault_flag;
+        MODEL_OBJECTS::joint_state_tree6.flag[1] = msg->joint_6_status.critical_joint_angle_flag;
+        MODEL_OBJECTS::joint_state_tree6.flag[2] = msg->joint_6_status.critical_temperature_flag;
+
+    }
+    rclcpp::Subscription<asystr2_interface::msg::RobotStatus>::SharedPtr subscription_;
+};
+
+class SavedPosesSubscriber : public rclcpp::Node
+{
+public:
+    SavedPosesSubscriber() : Node("poses_subscriber")
+    {
+        pose_subscription_ = create_subscription<asystr2_interface::msg::Poses>(
+            "saved_poses", 10,
+            [this](const asystr2_interface::msg::Poses::SharedPtr msg) {
+                handle_pose_message(msg);
+            });
+    }
+
+private:
+    void handle_pose_message(const asystr2_interface::msg::Poses::SharedPtr msg)
+    {
+//            RCLCPP_INFO(get_logger(), "Rece   ived %lu poses:", msg->poses.size());
+
+        for (int i = 0; i < int(msg->poses.size()); ++i)
+        {
+            const auto& pose = msg->poses[i];
+//                RCLCPP_INFO(get_logger(), "Pose %d:", i + 1);
+//                RCLCPP_INFO(get_logger(), "  x: %f", pose.x);
+//                RCLCPP_INFO(get_logger(), "  y: %f", pose.y);
+//                RCLCPP_INFO(get_logger(), "  z: %f", pose.z);
+//                RCLCPP_INFO(get_logger(), "  Euler Angle Pose:");
+//                RCLCPP_INFO(get_logger(), "    roll: %f", pose.euler_angle_pose.roll);
+//                RCLCPP_INFO(get_logger(), "    pitch: %f", pose.euler_angle_pose.pitch);
+//                RCLCPP_INFO(get_logger(), "    yaw: %f", pose.euler_angle_pose.yaw);
+
+            MODEL_OBJECTS::StoredPoses[i].set_description(pose.tag);
+            MODEL_OBJECTS::StoredPoses[i].setUID(pose.uid);
+
+            MODEL_OBJECTS::StoredPoses[i].x.set_content(pose.task_space_pose.x);
+            MODEL_OBJECTS::StoredPoses[i].y.set_content(pose.task_space_pose.y);
+            MODEL_OBJECTS::StoredPoses[i].z.set_content(pose.task_space_pose.z);
+
+            MODEL_OBJECTS::StoredPoses[i].roll.set_content(pose.task_space_pose.euler_angle_pose.roll);
+            MODEL_OBJECTS::StoredPoses[i].pitch.set_content(pose.task_space_pose.euler_angle_pose.pitch);
+            MODEL_OBJECTS::StoredPoses[i].yaw.set_content(pose.task_space_pose.euler_angle_pose.yaw);
+
+            MODEL_OBJECTS::StoredPoses[i].joint1.set_content(pose.joint_space_pose.j1.angle);
+            MODEL_OBJECTS::StoredPoses[i].joint2.set_content(pose.joint_space_pose.j2.angle);
+            MODEL_OBJECTS::StoredPoses[i].joint3.set_content(pose.joint_space_pose.j3.angle);
+            MODEL_OBJECTS::StoredPoses[i].joint4.set_content(pose.joint_space_pose.j4.angle);
+            MODEL_OBJECTS::StoredPoses[i].joint5.set_content(pose.joint_space_pose.j5.angle);
+            MODEL_OBJECTS::StoredPoses[i].joint6.set_content(pose.joint_space_pose.j6.angle);
+
+            MODEL_OBJECTS::StoredPoses[i].pose_saved = true;
+        }
+    }
+
+    rclcpp::Subscription<asystr2_interface::msg::Poses>::SharedPtr pose_subscription_;
+};
+
+class GetProperties : public rclcpp::Node{
+
+public:
+
+    using get_properties = asystr2_interface::srv::GetRobotProperties;
+
+    GetProperties() : Node("get_properties_node"){
+
+        client_ = create_client<get_properties>("get_robot_properties");
+
+        if(!client_->service_is_ready()){
+//                std::cout<<"Get properties service unavailable"<<std::endl;
+            return;
+        }
+    }
+private:
+    rclcpp::Client<get_properties>::SharedPtr client_;
+
+};
+
+class PoseSubscriber : public rclcpp::Node{
+
+public:
+
+
+    PoseSubscriber() : Node("pose_subscriber"){
+
+        subscription_ = create_subscription<asystr2_interface::msg::Pose>(
+            "/pose", 10,
+            std::bind(&PoseSubscriber::pose_callback, this, std::placeholders::_1));
+
+    }
+
+private:
+
+    void pose_callback(const asystr2_interface::msg::Pose::SharedPtr msg){
+
+//            std::cout<<"Pose received"<<std::endl;
+
+        MODEL_OBJECTS::Joint1_Angle.set_content(msg->joint_space_pose.j1.angle);
+        MODEL_OBJECTS::Joint2_Angle.set_content(msg->joint_space_pose.j2.angle);
+        MODEL_OBJECTS::Joint3_Angle.set_content(msg->joint_space_pose.j3.angle);
+        MODEL_OBJECTS::Joint4_Angle.set_content(msg->joint_space_pose.j4.angle);
+        MODEL_OBJECTS::Joint5_Angle.set_content(msg->joint_space_pose.j5.angle);
+        MODEL_OBJECTS::Joint6_Angle.set_content(msg->joint_space_pose.j6.angle);
+    }
+
+    rclcpp::Subscription<asystr2_interface::msg::Pose>::SharedPtr subscription_;
+};
+
+
+
+//Trajectory object code
+
+//    void init_trajectories(){
+
+//        for (int i = 0; i < 20; ++i) {
+//                // Create children features of type Pose
+//                Pose* pose1 = new Pose();
+//                Pose* pose2 = new Pose();
+
+//                pose1->set_description("StartPose");
+//                pose2->set_description("GoalPose");
+
+//                //Add identity and properties as children here
+
+//                // Create an array to store children features
+//                Feature* children[2] = {pose1, pose2};
+
+//                // Create a new Trajectory instance with children features
+//                trajectories[i] = new Trajectory(children);
+//        }
+
+//    }
+
+
+
+Property setModel code
+
+void QtProperties::setModel(Properties *properties){
+
+//    std::cout<<"Set model for properties"<<std::endl;
+
+//    for(int attr_index = 0 ; attr_index <9 ; attr_index++){
+//        QtAttribute_array[attr_index]->setModel(properties->attribute_array[attr_index]);
+//    }
+
+    if(children_initaliazed){
+
+//        std::cout<<"Children initialized"<<std::endl;
+
+        for (int childNum = 0; childNum < 2 ; childNum ++){
+
+            for(int attr_index = 0 ; attr_index < 10 ; attr_index++){
+                children[childNum]->QtAttribute_array[attr_index]->setModel(properties->children[childNum]->attribute_array[attr_index]);
+
+                }
+            }
+
+    }
+    else{
+
+//        std::cout<<"No children initialized called"<<std::endl;
+
+        QtAttribute_array[0]->setModel(properties->attribute_array[0]);
+    }
+
+//    for(int attr_index = 0 ; attr_index < 10 ; attr_index++){
+
+//        PINF_UserIOS.addItem(QString::fromStdString(properties->children[0]->attribute_array[attr_index]->get_description()));
+//    }
+
+}

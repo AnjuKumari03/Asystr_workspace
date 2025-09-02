@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from asystr2_interface/srv/EnablePINFDigitalInputOutput.srv
+// generated code does not contain a copyright notice
+
+#include "asystr2_interface/msg/PINFDigitalInputOutput.idl"
+
+module asystr2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request message")
+    struct EnablePINFDigitalInputOutput_Request {
+      asystr2_interface::msg::PINFDigitalInputOutput pinf_digital_input_output;
+    };
+    @verbatim (language="comment", text=
+      "Response message")
+    struct EnablePINFDigitalInputOutput_Response {
+      boolean success;
+    };
+  };
+};

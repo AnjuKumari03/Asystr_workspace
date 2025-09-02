@@ -1,0 +1,7 @@
+# ModifyPose.srv
+
+# Request Message
+Pose pose
+---
+# Response Message
+bool success

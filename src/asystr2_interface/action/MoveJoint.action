@@ -1,0 +1,9 @@
+string motion_type
+uint8 joint_number
+float64 joint_angle
+float64 rate
+---
+bool success
+float64 joint_angle
+---
+float64 joint_angle

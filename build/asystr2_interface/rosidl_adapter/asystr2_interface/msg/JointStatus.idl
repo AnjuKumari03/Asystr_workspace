@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asystr2_interface/msg/JointStatus.msg
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module msg {
+    struct JointStatus {
+      boolean critical_joint_angle_flag;
+
+      boolean over_current_flag;
+
+      boolean gate_driver_fault_flag;
+
+      boolean tracking_error_flag;
+
+      boolean steady_state_error_flag;
+
+      boolean over_temperature_flag;
+
+      boolean encoder_communication_error_flag;
+
+      boolean warning_joint_angle_flag;
+
+      boolean tracking_collision_error_flag;
+
+      boolean reference_angle_timeout_flag;
+    };
+  };
+};

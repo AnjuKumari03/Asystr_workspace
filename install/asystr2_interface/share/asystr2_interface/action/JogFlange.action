@@ -1,0 +1,18 @@
+# JogFlange.action
+# Action definition for jogging flange
+
+# Define the goal message
+
+## rate : {Fine, Coarse}
+int32 step_type
+## axis : {x,y,z}
+int32 axis
+## direction : {Positive_direction, Negative_direction}
+int32 direction
+int32 jogtype
+---
+# Define the result message
+string status
+---
+# Define the feedback message
+float64 current_position

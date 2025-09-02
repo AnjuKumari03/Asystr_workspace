@@ -1,0 +1,52 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asystr2_interface/msg/RobotStatus.msg
+// generated code does not contain a copyright notice
+
+#include "asystr2_interface/msg/ExtendedJointStatus.idl"
+#include "asystr2_interface/msg/ExtendedLJointStatus.idl"
+#include "asystr2_interface/msg/JointStatus.idl"
+#include "asystr2_interface/msg/LJointStatus.idl"
+
+module asystr2_interface {
+  module msg {
+    struct RobotStatus {
+      boolean motion_done_flag;
+
+      asystr2_interface::msg::JointStatus joint_1_status;
+
+      asystr2_interface::msg::ExtendedJointStatus extended_joint_1_status;
+
+      asystr2_interface::msg::JointStatus joint_2_status;
+
+      asystr2_interface::msg::ExtendedJointStatus extended_joint_2_status;
+
+      asystr2_interface::msg::LJointStatus ljoint_1_status;
+
+      asystr2_interface::msg::ExtendedLJointStatus extended_ljoint_1_status;
+
+      asystr2_interface::msg::JointStatus joint_3_status;
+
+      asystr2_interface::msg::ExtendedJointStatus extended_joint_3_status;
+
+      asystr2_interface::msg::JointStatus joint_4_status;
+
+      asystr2_interface::msg::ExtendedJointStatus extended_joint_4_status;
+
+      asystr2_interface::msg::LJointStatus ljoint_2_status;
+
+      asystr2_interface::msg::ExtendedLJointStatus extended_ljoint_2_status;
+
+      asystr2_interface::msg::JointStatus joint_5_status;
+
+      asystr2_interface::msg::ExtendedJointStatus extended_joint_5_status;
+
+      asystr2_interface::msg::JointStatus joint_6_status;
+
+      asystr2_interface::msg::ExtendedJointStatus extended_joint_6_status;
+
+      asystr2_interface::msg::LJointStatus ljoint_3_status;
+
+      asystr2_interface::msg::ExtendedLJointStatus extended_ljoint_3_status;
+    };
+  };
+};

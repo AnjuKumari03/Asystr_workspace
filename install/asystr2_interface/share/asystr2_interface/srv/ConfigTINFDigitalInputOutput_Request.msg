@@ -1,0 +1,2 @@
+# Request message
+TINFDigitalInputOutput tinf_digital_input_output

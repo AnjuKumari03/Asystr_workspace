@@ -1,0 +1,22 @@
+# MoveGripper.action
+# Action definition for moving gripper
+
+# Define the goal message
+
+## motion : {rotary, linear}
+string motion
+
+## type : {step, range}
+string type
+
+## direction : {up, down}
+string direction
+
+## side : {right, left}
+string side
+---
+# Define the result message
+string status
+---
+# Define the feedback message
+float64 feedback

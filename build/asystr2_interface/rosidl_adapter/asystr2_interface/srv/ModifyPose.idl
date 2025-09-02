@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from asystr2_interface/srv/ModifyPose.srv
+// generated code does not contain a copyright notice
+
+#include "asystr2_interface/msg/Pose.idl"
+
+module asystr2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "ModifyPose.srv")
+    struct ModifyPose_Request {
+      @verbatim (language="comment", text=
+        "Request Message")
+      asystr2_interface::msg::Pose pose;
+    };
+    @verbatim (language="comment", text=
+      "Response Message")
+    struct ModifyPose_Response {
+      boolean success;
+    };
+  };
+};

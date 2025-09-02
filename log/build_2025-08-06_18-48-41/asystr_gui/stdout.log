@@ -1,0 +1,21 @@
+[  1%] [34m[1mAutomatic UIC for target asystr_gui[0m
+[  1%] Built target asystr_gui_autogen
+[100%] Built target asystr_gui
+-- Install configuration: ""
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/asystr_gui/asystr_gui
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/package_run_dependencies/asystr_gui
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/parent_prefix_path/asystr_gui
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/ament_prefix_path.sh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/path.sh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/path.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.bash
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.sh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.zsh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.dsv
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/packages/asystr_gui
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/asystr_guiConfig.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/asystr_guiConfig-version.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.xml

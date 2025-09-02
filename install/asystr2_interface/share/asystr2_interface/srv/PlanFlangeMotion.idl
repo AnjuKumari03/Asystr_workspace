@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from asystr2_interface/srv/PlanFlangeMotion.srv
+// generated code does not contain a copyright notice
+
+#include "asystr2_interface/msg/TaskSpacePose.idl"
+
+module asystr2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "GenerateMoveitTrajectory.srv")
+    struct PlanFlangeMotion_Request {
+      @verbatim (language="comment", text=
+        "Request message")
+      string motion_type;
+
+      string planner_type;
+
+      string traj_type;
+
+      asystr2_interface::msg::TaskSpacePose pose;
+
+      string file_name;
+    };
+    @verbatim (language="comment", text=
+      "Response message")
+    struct PlanFlangeMotion_Response {
+      boolean success;
+    };
+  };
+};

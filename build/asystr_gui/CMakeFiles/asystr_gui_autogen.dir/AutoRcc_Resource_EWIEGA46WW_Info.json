@@ -1,0 +1,31 @@
+{
+	"BUILD_DIR" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui/asystr_gui_autogen",
+	"CMAKE_BINARY_DIR" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui",
+	"CMAKE_SOURCE_DIR" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui",
+	"INCLUDE_DIR" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui/asystr_gui_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Test.yaml",
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/Resources/Trial.yaml",
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Resources/asystr_3c.png",
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/Resources/downward_arrow.png",
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/Resources/waypoint.png",
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/Resources/rotate-right.png",
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/Resources/red_flag.png",
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/Resources/upward-arrow.png",
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/Resources/rotate-left.png",
+		"/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/Resources/green_flag.png"
+	],
+	"LOCK_FILE" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui/CMakeFiles/asystr_gui_autogen.dir/AutoRcc_Resource_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "Resource" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_Resource.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui/CMakeFiles/asystr_gui_autogen.dir/AutoRcc_Resource_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/Resource.qrc",
+	"VERBOSITY" : 0
+}

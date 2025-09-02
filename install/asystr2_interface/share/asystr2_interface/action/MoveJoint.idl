@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/MoveJoint.action
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module action {
+    struct MoveJoint_Goal {
+      string motion_type;
+
+      uint8 joint_number;
+
+      double joint_angle;
+
+      double rate;
+    };
+    struct MoveJoint_Result {
+      boolean success;
+
+      double joint_angle;
+    };
+    struct MoveJoint_Feedback {
+      double joint_angle;
+    };
+  };
+};

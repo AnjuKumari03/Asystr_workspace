@@ -1,0 +1,7 @@
+# ExecuteTrajectory.action
+# Action definition for executing a Moveit Trajectory
+string traj_file_path
+---
+string status
+---
+float64 current_position

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<robot name="colored_object" xmlns:xacro="http://ros.org/wiki/xacro">
+  <xacro:property name="mesh_scale" value="1 1 1"/>
+
+  <link name="substrate_station_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://a3c_temp_gripper_config/meshes/substrate_station.dae" scale="${mesh_scale}"/>
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://a3c_temp_gripper_config/meshes/substrate_station.dae" scale="${mesh_scale}"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>
+

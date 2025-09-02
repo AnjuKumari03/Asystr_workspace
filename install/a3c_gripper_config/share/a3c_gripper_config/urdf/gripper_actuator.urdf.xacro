@@ -1,0 +1,114 @@
+<?xml version="1.0"?>
+<robot name="a3c_gripper" xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:property name="scale" value="0.001" />
+    
+    <!-- Cover bracket link (main gripper body) -->
+    <link name="cover_bracket">
+        <visual>
+            <geometry>
+                <mesh
+                    filename="package://a3c_description/meshes/gripper/collision/iitm_cover.stl"
+                    scale="${scale} ${scale} ${scale}" />
+            </geometry>
+            <material name="grey">
+                <color rgba="0.8 0.8 0.8 1.0" />
+            </material>
+            <origin xyz="0 0 0" rpy="1.57 0 0" />
+        </visual>
+        <collision>
+            <geometry>
+                <mesh
+                    filename="package://a3c_description/meshes/gripper/collision/iitm_cover.stl"
+                    scale="${scale} ${scale} ${scale}" />
+            </geometry>
+            <origin xyz="0 0 0" rpy="1.57 0 0" />
+        </collision>
+        <inertial>
+            <mass value="0.2" />
+            <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001" />
+            <origin xyz="0 0 0" rpy="0 0 0" />
+        </inertial>
+    </link>
+    
+    <!-- Finger 1 link -->
+    <link name="finger1_link">
+        <visual>
+            <geometry>
+                <mesh
+                    filename="package://a3c_description/meshes/gripper/collision/iitm_finger.stl"
+                    scale="${scale} ${scale} ${scale}" />
+            </geometry>
+            <material name="blue">
+                <color rgba="0.0 0.0 1.0 1.0" />
+            </material>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+        </visual>
+        <collision>
+            <geometry>
+                <mesh
+                    filename="package://a3c_description/meshes/gripper/collision/iitm_finger.stl"
+                    scale="${scale} ${scale} ${scale}" />
+            </geometry>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+        </collision>
+        <inertial>
+            <mass value="0.05" />
+            <inertia ixx="0.00001" ixy="0.0" ixz="0.0" iyy="0.00001" iyz="0.0" izz="0.00001" />
+            <origin xyz="0 0 0" rpy="0 0 0" />
+        </inertial>
+    </link>
+    
+    <!-- Finger 2 link -->
+    <link name="finger2_link">
+        <visual>
+            <geometry>
+                <mesh
+                    filename="package://a3c_description/meshes/gripper/collision/iitm_finger.stl"
+                    scale="${scale} ${scale} ${scale}" />
+            </geometry>
+            <material name="blue">
+                <color rgba="0.0 0.0 1.0 1.0" />
+            </material>
+            <origin xyz="0 0 0" rpy="0 0 3.14" />
+        </visual>
+        <collision>
+            <geometry>
+                <mesh
+                    filename="package://a3c_description/meshes/gripper/collision/iitm_finger.stl"
+                    scale="${scale} ${scale} ${scale}" />
+            </geometry>
+            <origin xyz="0 0 0" rpy="0 0 3.14" />
+        </collision>
+        <inertial>
+            <mass value="0.05" />
+            <inertia ixx="0.00001" ixy="0.0" ixz="0.0" iyy="0.00001" iyz="0.0" izz="0.00001" />
+            <origin xyz="0 0 0" rpy="0 0 0" />
+        </inertial>
+    </link>
+    
+    <!-- Joint from l6 to gripper cover bracket -->
+    <joint name="l6_gripper_joint" type="fixed">
+        <parent link="l6"/>
+        <child link="cover_bracket"/>
+        <origin xyz="0.0 0.0 0.0" rpy="3.14 0.0 0.0"/>
+    </joint>
+    
+    <!-- Finger 1 prismatic joint -->
+    <joint name="finger1_joint" type="prismatic">
+        <parent link="cover_bracket" />
+        <child link="finger1_link" />
+        <axis xyz="1 0 0" />
+        <origin xyz="${-100.0*scale} ${-15.25*scale} ${-17.5*scale}" rpy="${-pi/2} 0 ${pi/2}" />
+        <limit effort="1000.0" lower="${-17*scale}" upper="${0*scale}" velocity="1.0" />
+    </joint>
+    
+    <!-- Finger 2 prismatic joint -->
+    <joint name="finger2_joint" type="prismatic">
+        <parent link="cover_bracket" />
+        <child link="finger2_link" />
+        <axis xyz="1 0 0" />
+        <origin xyz="${-100*scale} ${15.25*scale} ${-17.5*scale}" rpy="${-pi/2} 0 ${pi/2}" />
+        <limit effort="1000.0" lower="${0*scale}" upper="${17.0*scale}" velocity="1.0" />
+    </joint>
+
+</robot>

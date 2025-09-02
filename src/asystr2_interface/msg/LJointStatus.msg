@@ -1,0 +1,9 @@
+bool hard_fault_flag
+bool usage_fault_flag
+bool bus_fault
+bool memory_management_fault
+
+bool overvoltage_fault
+bool undervoltage_fault
+bool servo_can_communication_error_flag
+bool data_can_communication_error_flag

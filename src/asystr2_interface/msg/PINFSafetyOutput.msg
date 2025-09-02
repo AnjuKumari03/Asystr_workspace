@@ -1,0 +1,2 @@
+bool safety_output_1
+bool safety_output_2

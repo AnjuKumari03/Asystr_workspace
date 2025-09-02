@@ -1,0 +1,3 @@
+bool green_button_flag
+bool red_button_flag
+bool emergency_button_flag

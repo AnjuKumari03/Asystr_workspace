@@ -1,0 +1,52 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/StepFlange.action
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module action {
+    @verbatim (language="comment", text=
+      "StepFlange.action" "\n"
+      "Action definition for step motion of Flange")
+    struct StepFlange_Goal {
+      @verbatim (language="comment", text=
+        "Define the goal message" "\n"
+        "motiontype: {MoveJoint, MoveTo}")
+      string motion_type;
+
+      @verbatim (language="comment", text=
+        "delx (in mm): [2,10] U [-10, -2]")
+      string delx;
+
+      @verbatim (language="comment", text=
+        "dely (in mm): [2,10] U [-10, -2]")
+      string dely;
+
+      @verbatim (language="comment", text=
+        "delz (in mm): [2,10] U [-10, -2]")
+      string delz;
+
+      @verbatim (language="comment", text=
+        "roll (in degrees): [1,5] U [-5, -1]")
+      string delroll;
+
+      @verbatim (language="comment", text=
+        "pitch (in degrees): [1,5] U [-5, -1]")
+      string delpitch;
+
+      @verbatim (language="comment", text=
+        "yaw (in degrees): [1,5] U [-5, -1]")
+      string delyaw;
+    };
+    @verbatim (language="comment", text=
+      "Define the result message")
+    struct StepFlange_Result {
+      string status;
+    };
+    @verbatim (language="comment", text=
+      "Define the feedback message")
+    struct StepFlange_Feedback {
+      double current_position;
+    };
+  };
+};

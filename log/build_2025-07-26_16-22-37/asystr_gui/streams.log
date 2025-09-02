@@ -1,0 +1,25 @@
+[0.025s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui -- -j20 -l20
+[0.143s] [  1%] [34m[1mAutomatic UIC for target asystr_gui[0m
+[0.161s] [  1%] Built target asystr_gui_autogen
+[0.231s] [100%] Built target asystr_gui
+[0.265s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui -- -j20 -l20
+[0.267s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui
+[0.274s] -- Install configuration: ""
+[0.274s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/asystr_gui/asystr_gui
+[0.274s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/package_run_dependencies/asystr_gui
+[0.274s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/parent_prefix_path/asystr_gui
+[0.274s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/ament_prefix_path.sh
+[0.274s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/ament_prefix_path.dsv
+[0.274s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/path.sh
+[0.274s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/path.dsv
+[0.274s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.bash
+[0.274s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.sh
+[0.275s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.zsh
+[0.275s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.dsv
+[0.275s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.dsv
+[0.275s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/packages/asystr_gui
+[0.275s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.275s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/asystr_guiConfig.cmake
+[0.275s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/asystr_guiConfig-version.cmake
+[0.275s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.xml
+[0.289s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui

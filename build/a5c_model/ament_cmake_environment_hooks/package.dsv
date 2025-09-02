@@ -1,0 +1,4 @@
+source;share/a5c_model/local_setup.bash
+source;share/a5c_model/local_setup.dsv
+source;share/a5c_model/local_setup.sh
+source;share/a5c_model/local_setup.zsh

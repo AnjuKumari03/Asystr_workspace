@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--This does not replace URDF, and is not an extension of URDF.
+    This is a format for representing semantic information about the robot structure.
+    A URDF file must exist for this robot as well, where the joints and the links that are referenced are defined
+-->
+<robot name="a3c_gripper_actuator">
+    <!--GROUPS: Representation of a set of joints and links. This can be useful for specifying DOF to plan for, defining arms, end effectors, etc-->
+    <!--LINKS: When a link is specified, the parent joint of that link (if it exists) is automatically included-->
+    <!--JOINTS: When a joint is specified, the child link of that joint (which will always exist) is automatically included-->
+    <!--CHAINS: When a chain is specified, all the links along the chain (including endpoints) are included in the group. Additionally, all the joints that are parents to included links are also included. This means that joints along the chain and the parent joint of the base link are included in the group-->
+    <!--SUBGROUPS: Groups can also be formed by referencing to already defined group names-->
+    
+    <!-- Robot arm planning group (main group for motion planning) -->
+    <group name="a3c_robot_arm">
+        <joint name="virtual_joint"/>
+        <joint name="base_link_l1_joint"/>
+        <joint name="l1_l2_joint"/>
+        <joint name="l2_l3_joint"/>
+        <joint name="l3_l4_joint"/>
+        <joint name="l4_l5_joint"/>
+        <joint name="l5_l6_joint"/>
+    </group>
+    
+    <group name="full_robot">
+    <joint name="virtual_joint"/>
+    <joint name="base_link_l1_joint"/>
+    <joint name="l1_l2_joint"/>
+    <joint name="l2_l3_joint"/>
+    <joint name="l3_l4_joint"/>
+    <joint name="l4_l5_joint"/>
+    <joint name="l5_l6_joint"/>
+    <joint name="finger1_joint"/>
+    <joint name="finger2_joint"/>
+</group>
+    
+    <!-- Gripper planning group (for gripper-only control) -->
+    <group name="gripper">
+        <joint name="finger1_joint"/>
+        <joint name="finger2_joint"/>
+    </group>
+    
+    <!-- End effector definition -->
+    <group name="a3c_robot_endeffector">
+        <link name="cover_bracket"/>
+        <link name="finger1_link"/>
+        <link name="finger2_link"/>
+    </group>
+    
+    <!--GROUP STATES: Purpose: Define a named state for a particular group, in terms of joint values. This is useful to define states like 'folded arms'-->
+    <group_state name="default" group="a3c_robot_arm">
+        <joint name="base_link_l1_joint" value="0"/>
+        <joint name="l1_l2_joint" value="0"/>
+        <joint name="l2_l3_joint" value="0"/>
+        <joint name="l3_l4_joint" value="0"/>
+        <joint name="l4_l5_joint" value="0"/>
+        <joint name="l5_l6_joint" value="0"/>
+    </group_state>
+    
+    <group_state name="arm_home" group="full_robot">
+        <joint name="base_link_l1_joint" value="0"/>
+        <joint name="l1_l2_joint" value="0"/>
+        <joint name="l2_l3_joint" value="0"/>
+        <joint name="l3_l4_joint" value="0"/>
+        <joint name="l4_l5_joint" value="0"/>
+        <joint name="l5_l6_joint" value="0"/>
+        <joint name="finger1_joint" value="0.0"/>
+        <joint name="finger2_joint" value="0.0"/>
+    </group_state>
+    
+    <group_state name="gripper_open" group="gripper">
+        <joint name="finger1_joint" value="-0.017"/>
+        <joint name="finger2_joint" value="0.017"/>
+    </group_state>
+    
+    <group_state name="gripper_closed" group="gripper">
+        <joint name="finger1_joint" value="0.0"/>
+        <joint name="finger2_joint" value="0.0"/>
+    </group_state>
+    
+    <group_state name="max_error_pose" group="a3c_robot_arm">
+        <joint name="base_link_l1_joint" value="0"/>
+        <joint name="l1_l2_joint" value="1.5707"/>
+        <joint name="l2_l3_joint" value="0"/>
+        <joint name="l3_l4_joint" value="0"/>
+        <joint name="l4_l5_joint" value="0"/>
+        <joint name="l5_l6_joint" value="0"/>
+      
+    </group_state>
+    
+    <!--END EFFECTOR: Purpose: Represent information about an end effector.-->
+    <end_effector name="a3c_robot_endeffector" parent_link="l6" group="a3c_robot_endeffector"/>
+    
+    <!--VIRTUAL JOINT: Purpose: this element defines a virtual joint between a robot link and an external frame of reference (considered fixed with respect to the robot)-->
+    <virtual_joint name="virtual_joint" type="fixed" parent_frame="world" child_link="base_link"/>
+    
+    <!--DISABLE COLLISIONS: By default it is assumed that any link of the robot could potentially come into collision with any other link in the robot. This tag disables collision checking between a specified pair of links. -->
+    <!-- Original robot link collisions -->
+    <disable_collisions link1="base_link" link2="l1" reason="Adjacent"/>
+    <disable_collisions link1="base_link" link2="l2" reason="Never"/>
+    <disable_collisions link1="l1" link2="l2" reason="Adjacent"/>
+    <disable_collisions link1="l2" link2="l3" reason="Adjacent"/>
+    <disable_collisions link1="l2" link2="l4" reason="Never"/>
+    <disable_collisions link1="l3" link2="l4" reason="Adjacent"/>
+    <disable_collisions link1="l3" link2="l5" reason="Never"/>
+    <disable_collisions link1="l3" link2="l6" reason="Never"/>
+    <disable_collisions link1="l4" link2="l5" reason="Adjacent"/>
+    <disable_collisions link1="l4" link2="l6" reason="Never"/>
+    <disable_collisions link1="l5" link2="l6" reason="Adjacent"/>
+    
+    <!-- Gripper internal collisions -->
+    <disable_collisions link1="l6" link2="cover_bracket" reason="Adjacent"/>
+    <disable_collisions link1="cover_bracket" link2="finger1_link" reason="Adjacent"/>
+    <disable_collisions link1="cover_bracket" link2="finger2_link" reason="Adjacent"/>
+    <disable_collisions link1="finger1_link" link2="finger2_link" reason="Never"/>
+    
+    <!-- Robot arm to gripper collisions that should be disabled -->
+    <disable_collisions link1="l5" link2="cover_bracket" reason="Never"/>
+    <disable_collisions link1="l5" link2="finger1_link" reason="Never"/>
+    <disable_collisions link1="l5" link2="finger2_link" reason="Never"/>
+    <disable_collisions link1="l4" link2="cover_bracket" reason="Never"/>
+    
+    <disable_collisions link1="base_link" link2="table_base_link" reason="Never"/>
+    <disable_collisions link1="l1" link2="table_base_link" reason="Never"/>
+    <!--<disable_collisions link1="table_base_link" link2="substrate_station_base_link" reason="Never"/>
+    <disable_collisions link1="base_link" link2="substrate_station_base_link" reason="Never"/> -->
+
+</robot>

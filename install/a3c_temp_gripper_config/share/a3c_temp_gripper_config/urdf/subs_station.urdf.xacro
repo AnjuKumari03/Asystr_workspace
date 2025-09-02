@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<robot name="colored_object" xmlns:xacro="http://ros.org/wiki/xacro">
+  <xacro:property name="mesh_scale" value="1 1 1"/>
+
+
+  <link name="substrate_station_base_link">
+    <joint name="fixed_joint" type="fixed">
+	<parent link="world"/>
+	<child link="substrate_station_base_link"/>
+    </joint>
+    <visual>
+      <geometry>
+        <mesh filename="package://a3c_temp_gripper_config/meshes/substrate_station_base_link.dae" scale="${mesh_scale}"/>
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://a3c_temp_gripper_config/meshes/substrate_station_base_link.dae" scale="${mesh_scale}"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="1.0"/>
+      <origin xyz="0 0 0"/>
+      <inertia
+        ixx="0.001" ixy="0.0" ixz="0.0"
+        iyy="0.001" iyz="0.0"
+        izz="0.001"/>
+    </inertial>
+  </link>
+</robot>
+

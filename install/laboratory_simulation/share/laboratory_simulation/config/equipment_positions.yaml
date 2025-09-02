@@ -1,0 +1,70 @@
+# Laboratory Equipment Positions and Dimensions
+# Coordinate System: Robot-centered (robot base at 0,0,0.8)
+# All dimensions in meters
+
+laboratory_setup:
+  table:
+    position: [0.0, 0.0, 0.75]  # Table center, Z adjusted for thickness
+    dimensions: [1.125, 1.125, 0.1]  # Length, Width, Thickness
+    
+  equipment:
+    spincoater:
+      position: [-0.345, 0.433, 0.95]  # Z = table_surface + height/2 (0.8 + 0.15)
+      dimensions:
+        type: "cylinder"
+        radius: 0.145
+        height: 0.3
+      color: "black"
+      description: "Spincoater for substrate processing"
+      
+    pipette_tip_rack:
+      position: [0.112, 0.45, 0.835]  # Z = table_surface + height/2 (0.8 + 0.035)
+      dimensions:
+        type: "box"
+        size: [0.124, 0.084, 0.070]  # Length, Width, Height
+      color: "yellow"
+      description: "Rack for pipette tips storage"
+      
+    substrate_station:
+      position: [0.425, 0.1, 0.925]  # Z = table_surface + height/2 (0.8 + 0.125)
+      dimensions:
+        type: "box"
+        size: [0.224, 0.1, 0.250]  # Length, Width, Height
+      color: "black"
+      description: "Station for substrate handling"
+      
+    vial_station:
+      position: [0.350, -0.375, 0.85]  # Z = table_surface + height/2 (0.8 + 0.05)
+      dimensions:
+        type: "box"
+        size: [0.350, 0.360, 0.1]  # Length, Width, Height
+      color: "black"
+      description: "Platform for vial storage and handling"
+      
+    imaging_station:
+      position: [0.1, -0.425, 0.85]  # Z = table_surface + height/2 (0.8 + 0.05)
+      dimensions:
+        type: "box"
+        size: [0.15, 0.1, 0.1]  # Length, Width, Height
+      color: "yellow"
+      description: "Station for imaging and analysis"
+      
+    hot_plate:
+      position: [-0.45, -0.46, 0.8425]  # Z = table_surface + height/2 (0.8 + 0.0425)
+      dimensions:
+        type: "cylinder"
+        radius: 0.067
+        height: 0.085
+      color: "black"
+      description: "Hot plate for heating samples"
+
+# Robot workspace boundaries (from robot center)
+workspace:
+  x_range: [-0.5625, 0.5625]  # ±562.5mm from robot center
+  y_range: [-0.5625, 0.5625]  # ±562.5mm from robot center
+  z_range: [0.8, 1.2]         # From table surface to max reach
+
+# Safety zones
+safety:
+  minimum_clearance: 0.05     # 5cm minimum clearance from equipment
+  emergency_stop_zone: 0.05    # 5cm emergency stop zone

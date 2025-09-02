@@ -1,0 +1,91 @@
+[0.022s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config': CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_gripper_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_description:/home/milab-ubuntu/asystr_userspace/ws_moveit2/install/pilz_industrial_motion_planner_testutils:/home/milab-ubuntu/asystr_userspace/ws_moveit2/install/pilz_industrial_motion_planner:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config -- -j20 -l20
+[0.048s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[0.054s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[0.151s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.152s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.155s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.161s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.169s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.271s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.286s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.301s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.302s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.367s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.398s] -- Found rclcpp_lifecycle: 16.0.14 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.410s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[0.430s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[0.454s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.528s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[0.549s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[0.566s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[0.594s] -- Found moveit_visual_tools: 4.1.2 (/opt/ros/humble/share/moveit_visual_tools/cmake)
+[0.640s] -- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+[0.644s] -- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[0.644s] -- Found OGRE
+[0.644s] --   static     : OFF
+[0.644s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[0.645s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.645s] --   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+[0.645s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[0.645s] -- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+[0.645s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.645s] -- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+[0.645s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.645s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.645s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.645s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.762s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.836s] -- Configuring done
+[0.856s] -- Generating done
+[0.862s] -- Build files have been written to: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config
+[0.946s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config' returned '0': CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_gripper_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_description:/home/milab-ubuntu/asystr_userspace/ws_moveit2/install/pilz_industrial_motion_planner_testutils:/home/milab-ubuntu/asystr_userspace/ws_moveit2/install/pilz_industrial_motion_planner:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config -- -j20 -l20
+[0.950s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config': CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_gripper_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_description:/home/milab-ubuntu/asystr_userspace/ws_moveit2/install/pilz_industrial_motion_planner_testutils:/home/milab-ubuntu/asystr_userspace/ws_moveit2/install/pilz_industrial_motion_planner:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config
+[0.964s] -- Install configuration: ""
+[0.964s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch
+[0.964s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/spawn_controllers.launch.py
+[0.964s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/moveit.rviz
+[0.964s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/moveit_rviz.launch.py
+[0.964s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/test.launch.py
+[0.964s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/.vscode
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/.vscode/settings.json
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/.vscode/c_cpp_properties.json
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/setup_assistant.launch.py
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/warehouse.launch.py
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/a3c.launch.py
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/demo.launch.py
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/warehouse_db.launch.py
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/static_virtual_joint_tfs.launch.py
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/rsp.launch.py
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/asystr_demo.launch.xml
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/blended_motion.launch.py
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/launch/move_group.launch.py
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/pilz_cartesian_limits.yaml
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/moveit.rviz
+[0.965s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/joint_limits.yaml
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/a3c_model.ros2_control.xacro
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/moveit_controllers.yaml
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/ros2_controllers.yaml
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/kinematics.yaml
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/pilz_industrial_motion_planner_planning.yaml
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/a3c_model.urdf.xacro
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/initial_positions.yaml
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/a3c_model.srdf
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/config/ompl_planning.yaml
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/.setup_assistant
+[0.966s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/ament_index/resource_index/package_run_dependencies/a3c_model_config
+[0.966s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/ament_index/resource_index/parent_prefix_path/a3c_model_config
+[0.966s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/environment/ament_prefix_path.sh
+[0.966s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/environment/ament_prefix_path.dsv
+[0.966s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/environment/path.sh
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/environment/path.dsv
+[0.967s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/local_setup.bash
+[0.967s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/local_setup.sh
+[0.967s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/local_setup.zsh
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/local_setup.dsv
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.dsv
+[0.967s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/ament_index/resource_index/packages/a3c_model_config
+[0.967s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/cmake/a3c_model_configConfig.cmake
+[0.967s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/cmake/a3c_model_configConfig-version.cmake
+[0.967s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.xml
+[0.972s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config' returned '0': CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_gripper_config:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_description:/home/milab-ubuntu/asystr_userspace/ws_moveit2/install/pilz_industrial_motion_planner_testutils:/home/milab-ubuntu/asystr_userspace/ws_moveit2/install/pilz_industrial_motion_planner:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config

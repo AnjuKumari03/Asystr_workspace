@@ -1,0 +1,28 @@
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/ModifyPoseClient.cpp:[m[K In member function ‘[01m[Kvoid ModifyPose::modify_pose_Request(std::string, float*, float*, std::string, std::string)[m[K’:
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/ModifyPoseClient.cpp:10:121:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Klabel[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   10 | void ModifyPose::modify_pose_Request(std::string tag,float pose[6], float joint_angles[6], std::string UID, [01;35m[Kstd::string label[m[K){
+      |                                                                                                             [01;35m[K~~~~~~~~~~~~^~~~~[m[K
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtActivity.cpp:[m[K In function ‘[01m[Kvoid QtLogger::myMessageHandler(QtMsgType, const QMessageLogContext&, const QString&)[m[K’:
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtActivity.cpp:21:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   21 | void myMessageHandler([01;35m[KQtMsgType type[m[K, const QMessageLogContext &context, const QString &msg)
+      |                       [01;35m[K~~~~~~~~~~^~~~[m[K
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:[m[K In constructor ‘[01m[KQtProperties::QtProperties(QtAttribute**)[m[K’:
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:3:41:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KProperty_attribute_array[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    3 | QtProperties::QtProperties([01;35m[KQtAttribute *Property_attribute_array[][m[K){
+      |                            [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:[m[K In constructor ‘[01m[KQtProperties::QtProperties(QtFeature**)[m[K’:
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:9:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kproperty_children[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    9 | QtProperties::QtProperties([01;35m[KQtFeature **property_children[m[K){
+      |                            [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:[m[K In member function ‘[01m[Kvoid QtProperties::setModel(Properties*)[m[K’:
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:16:41:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kproperties[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   16 | void QtProperties::setModel([01;35m[KProperties *properties[m[K){
+      |                             [01;35m[K~~~~~~~~~~~~^~~~~~~~~~[m[K
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtFeature.cpp:[m[K In constructor ‘[01m[KQtFrame::QtFrame(QtAttribute**)[m[K’:
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtFeature.cpp:552:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KQtattribute_array[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  552 | QtFrame::QtFrame([01;35m[KQtAttribute *Qtattribute_array[20][m[K) {
+      |                  [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtFeature.cpp:[m[K In member function ‘[01m[Kvoid QtTrajectory::setModel(Trajectory*)[m[K’:
+[01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtFeature.cpp:678:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktrajectories[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  678 | void QtTrajectory::setModel([01;35m[KTrajectory trajectories[5][m[K){
+      |                             [01;35m[K~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K

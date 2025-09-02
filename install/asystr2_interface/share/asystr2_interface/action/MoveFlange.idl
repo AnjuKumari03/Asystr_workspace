@@ -1,0 +1,31 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/MoveFlange.action
+// generated code does not contain a copyright notice
+
+#include "asystr2_interface/msg/TaskSpacePose.idl"
+
+module asystr2_interface {
+  module action {
+    struct MoveFlange_Goal {
+      string motion_type;
+
+      string traj_type;
+
+      asystr2_interface::msg::TaskSpacePose pose;
+
+      double rate;
+    };
+    struct MoveFlange_Result {
+      boolean success;
+
+      asystr2_interface::msg::TaskSpacePose final_pose;
+    };
+    struct MoveFlange_Feedback {
+      string motion_type;
+
+      asystr2_interface::msg::TaskSpacePose pose;
+
+      double rate;
+    };
+  };
+};

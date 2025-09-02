@@ -1,0 +1,13 @@
+# MoveHifu.action
+# Action definition for moving HIFU tool
+
+# Define the goal message
+
+## actuator_state : {lt_rotr_max, lt_rotr_min, rt_rotr_max, rt_rotr_min, lt_linr_max, lt_linr_min, rt_linr_max, rt_linr_min}
+string actuator_state
+---
+# Define the result message
+string status
+---
+# Define the feedback message
+float64 feedback

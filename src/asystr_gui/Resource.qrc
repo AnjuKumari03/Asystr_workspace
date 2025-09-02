@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>src/Resources/asystr_3c.png</file>
+        <file>Resources/downward_arrow.png</file>
+        <file>Resources/rotate-left.png</file>
+        <file>Resources/rotate-right.png</file>
+        <file>Resources/upward-arrow.png</file>
+        <file>Resources/green_flag.png</file>
+        <file>Resources/red_flag.png</file>
+        <file>Resources/waypoint.png</file>
+    </qresource>
+    <qresource prefix="/file">
+        <file>src/Test.yaml</file>
+        <file>Resources/Trial.yaml</file>
+    </qresource>
+</RCC>

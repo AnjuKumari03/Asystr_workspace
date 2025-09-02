@@ -1,0 +1,3 @@
+# GetRobotProperties.srv
+
+# Request message

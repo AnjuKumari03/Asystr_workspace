@@ -1,0 +1,24 @@
+# MoveSGLGripper.action
+# Action definition for moving gripper
+
+# Define the goal message
+
+## type : {motion, home}
+string type
+
+## Motor : {MotorA, MotorB}
+string motor
+
+## rate value
+int32 rate
+
+## range value 
+float64 position
+---
+# Define the result message
+string status
+
+float64 absolute_position
+---
+# Define the feedback message
+float64 feedback

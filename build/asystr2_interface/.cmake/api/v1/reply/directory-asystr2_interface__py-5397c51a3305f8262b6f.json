@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "asystr2_interface__py",
+		"source" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface/asystr2_interface__py"
+	}
+}

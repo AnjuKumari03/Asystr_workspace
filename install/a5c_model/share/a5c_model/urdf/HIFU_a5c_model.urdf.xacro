@@ -1,0 +1,210 @@
+<?xml version="1.0"?>
+<robot name="a5c_model" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <!-- We have to change the mass and inertial paramters, get them also  -->
+
+    <!--Macro function for link parameters-->
+    <xacro:macro name="link_temp" params="name xyz rpy mat scale mass ixx iyy izz ixy ixz iyz">
+        <link name="${name}">
+            <!--Visual link parameters-->
+            <visual>
+                <geometry>
+                    <mesh filename="package://a5c_model/a5c/visual/${name}.dae" scale="${scale}"/>
+                </geometry>
+                <xacro:if value="${mat == 'white'}">
+                    <material name="white">
+                        <color rgba="1 1 1 1"/> <!-- White color with full opacity -->
+                    </material>
+                </xacro:if>
+                <origin xyz="${xyz}" rpy="${rpy}" />
+            </visual>
+
+            <!--Collision link parameters-->
+            <collision>
+                <geometry>
+                    <mesh filename="package://a5c_model/a5c/collision/${name}_collision.stl" scale="${scale}"/>
+                </geometry>
+                <origin xyz="${xyz}" rpy="${rpy}" />
+            </collision>
+
+            <!--Inertial link parameters-->
+            <inertial>
+                <origin xyz="${xyz}" rpy="${rpy}" />
+                <mass value="${mass}" />
+                <inertia ixx="${ixx}" ixy="${ixy}" ixz="${ixz}" 
+                         iyy="${iyy}" iyz="${iyz}"
+                         izz="${izz}" />
+            </inertial>
+        </link>
+    </xacro:macro>
+
+    <!--Macro function for joint parameters-->
+    <xacro:macro name="joint_temp" params="parent child type xyz rpy lower_lim upper_lim">
+        <xacro:if value="${type == 'revolute'}">
+            <joint name="${parent}_${child}_joint" type="revolute" >
+                <parent link="${parent}" />
+                <child link="${child}" />
+                <origin xyz="${xyz}" rpy="${rpy}" />
+                <axis xyz="0.0 0.0 1.0" />
+                <limit lower="${lower_lim}" upper="${upper_lim}" velocity="100.0" effort="100.0"/>
+            </joint>
+        </xacro:if>
+
+        <xacro:if value="${type == 'fixed'}">
+            <joint name="${parent}_${child}_joint" type="fixed" >
+                <parent link="${parent}" />
+                <child link="${child}" />
+                <origin xyz="${xyz}" rpy="${rpy}" />
+            </joint>
+        </xacro:if>
+    </xacro:macro>
+   
+    <!-- Adding the world frame -->
+    <link name="world" />
+
+    <!-- Connecting the world frame to hifu_cart -->
+    <joint name="world_to_hifu_cart" type="fixed">
+        <parent link="world"/>
+        <child link="hifu_cart"/>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+    </joint>
+    
+    <!--hifu_cart: link parameters-->
+    <xacro:link_temp name="hifu_cart" xyz="-0.33 0.025 -0.72" rpy="${pi / 2.0} 0.0 -${pi / 2.0}" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.1" ixx="0.03" iyy="0.03" izz="0.03" 
+                     ixy="0.0" ixz="0.0" iyz="0.0"/>
+    <!--hifu_cart and base_link: joint parameters-->
+    <xacro:joint_temp parent="hifu_cart" child="base_link" type="fixed" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--base_link: link parameters-->
+    <xacro:link_temp name="base_link" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" mat="None" scale="1.0 1.0 1.0"
+                     mass="0.1" ixx="0.03" iyy="0.03" izz="0.03" 
+                     ixy="0.0" ixz="0.0" iyz="0.0"/>
+    <!--base_link and l1: joint parameters-->
+    <xacro:joint_temp parent="base_link" child="l1" type="revolute" xyz="0.0 0.0 0.207" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l1: link parameters-->
+    <xacro:link_temp name="l1" xyz="0.0 0.0 -0.149" rpy="0.0 0.0 0.0" mat="None" scale="1.0 1.0 1.0"
+                     mass="5.1" ixx="30498.55e-6" iyy="18651.95e-6" izz="18651.95e-6"
+                     ixy="-7.99e-6" ixz="-10.33e-6" iyz="-10913.84e-6" />
+    <!--l1 and l2: joint parameters-->
+    <xacro:joint_temp parent="l1" child="l2" type="revolute" xyz="0.0 0.150 0.0" rpy="-${pi / 2.0} -${pi / 2.0} 0.0 " lower_lim="-${((5.0*pi)/6.0)}" upper_lim="${((5.0*pi)/6.0)}" />
+
+    <!--l2: link parameters-->
+    <xacro:link_temp name="l2" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" mat="None" scale="1.0 1.0 1.0"
+                     mass="1.36" ixx="1658.64e-6" iyy="13069.00e-6" izz="14101.00e-6" 
+                     ixy="0.0" ixz="-39.96e-6" iyz="0.0" />
+    <!--l2 and l3: joint parameters-->
+    <xacro:joint_temp parent="l2" child="l3" type="revolute" xyz="0.410 0.0 -0.1345" rpy=" 0.0 0.0 ${pi / 2.0}" lower_lim="-${((5.0*pi)/6.0)}" upper_lim="${((5.0*pi)/6.0)}" />
+
+    <!--l3: link parameters-->
+    <xacro:link_temp name="l3" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" mat="None" scale="1.0 1.0 1.0"
+                     mass="3.32" ixx="17921.00e-6" iyy="11307.00e-6" izz="10111.00e-6" 
+                     ixy="19.58e-6" ixz="25.03e-6" iyz="-6255.00e-6" />
+    <!--l3 and l4: joint parameters-->
+    <xacro:joint_temp parent="l3" child="l4" type="revolute" xyz="0.0 -0.412 0.0" rpy="${pi / 2.0} 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l4: link parameters-->
+    <xacro:link_temp name="l4" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" mat="None" scale="1.0 1.0 1.0"
+                     mass="0.51" ixx="1041.6e-6" iyy="1147.00e-6" izz="490.06e-6" 
+                     ixy="0.633e-6" ixz="1.694e-6" iyz="-126.61e-6" />
+    <!--l4 and l5: joint parameters-->
+    <xacro:joint_temp parent="l4" child="l5" type="revolute" xyz="0.0 0.174 0.0" rpy="-${pi / 2.0} 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l5: link parameters-->
+    <xacro:link_temp name="l5" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" mat="None" scale="1.0 1.0 1.0"
+                     mass="2.49" ixx="12154.00e-6" iyy="7124.00e-6" izz="7121.00e-6" 
+                     ixy="-16.3e-6" ixz="13.5e-6" iyz="4268.00e-6" />
+    <!--l5 and l6: joint parameters-->
+    <xacro:joint_temp parent="l5" child="l6" type="revolute" xyz="0.0 -0.175 0.0" rpy="${pi / 2.0} -${pi / 2.0} 0.0" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l6: link parameters-->
+    <xacro:link_temp name="l6" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" mat="None" scale="1.0 1.0 1.0"
+                     mass="0.5" ixx="352.79e-6" iyy="341.52e-6" izz="518.42e-6" 
+                     ixy="0.031e-6" ixz="0.726e-6" iyz="-17.24e-6" />
+    <!-- l6 and hifu_base_link: joint parameters -->
+    <xacro:joint_temp parent="l6" child="hifu_base_link" type="fixed" xyz="0.0 0.0 0.002" rpy="${-pi/2} 0.0 ${-pi/2}" lower_lim="-${pi}" upper_lim="${pi}"/>
+
+    <!-- hifu base link: link parameters -->
+    <xacro:link_temp name="hifu_base_link" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.5618128228112934" ixx="0.0033" iyy="0.004091" izz="0.002745" ixy="-0.000104" ixz="-0.000737" iyz="-9.5e-05" />
+
+    <!-- hifu_base_link and hifu_left_3: joint parameters -->
+    <xacro:joint_temp parent="hifu_base_link" child="hifu_left_3" type="fixed" xyz="-0.082653 -0.052675 -0.124339" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}"/>
+
+    <!-- hifu_left_3 : link parameters -->
+    <xacro:link_temp name="hifu_left_3" xyz="0.082653 0.052675 0.124339" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.04807762724333831" ixx="0.000113" iyy="0.000128" izz="5.1e-05"
+                     ixy="-1e-06" ixz="5e-06" iyz="1e-05" />
+
+    <!-- hifu_base_link and hifu_right_3: joint parameters -->
+    <xacro:joint_temp parent="hifu_base_link" child="hifu_right_3" type="fixed" xyz="0.08529 -0.04829 -0.096848" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}"/>
+
+    <!-- hifu_right_3 : link parameters -->
+    <xacro:link_temp name="hifu_right_3" xyz="-0.08529 0.04829 0.096848" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.0481622079419944" ixx="0.000113" iyy="0.000128" izz="5.1e-05"
+                     ixy="-1e-06" ixz="5e-06" iyz="1e-05" />
+
+    <!-- hifu_left_3 and hifu_left_2: joint parameters -->
+    <xacro:joint_temp parent="hifu_left_3" child="hifu_left_2" type="fixed" xyz="-0.023097 0.003398 -0.062431" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}"/>
+
+    <!-- hifu_left_2 : link parameters -->
+    <xacro:link_temp name="hifu_left_2" xyz="0.10575 0.049277 0.18677" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.014438073263176789" ixx="0.000010" iyy="0.00001" izz="0.00001"
+                     ixy="0.0" ixz="0.0" iyz="0.0" />
+
+    <!-- hifu_right_3 and hifu_right_2: joint parameters -->
+    <xacro:joint_temp parent="hifu_right_3" child="hifu_right_2" type="fixed" xyz="0.022887 0.004599 -0.089922" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}"/>
+   
+    <!-- hifu_right_2 : link parameters -->
+    <xacro:link_temp name="hifu_right_2" xyz="-0.108177 0.043691 0.18677" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.014438073263176789" ixx="0.000010" iyy="0.00001" izz="0.00001"
+                     ixy="0.0" ixz="0.0" iyz="0.0" />
+
+    <!-- hifu_left_2 and hifu_left_1: joint parameters -->
+    <xacro:joint_temp parent="hifu_left_2" child="hifu_left_1" type="fixed" xyz="-0.007445 -0.002195 0.009492" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}"/>  
+
+    <!-- hifu_left_1 : link parameters -->
+    <xacro:link_temp name="hifu_left_1" xyz="0.113195 0.051472 0.177278" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.014438073263176789" ixx="0.000010" iyy="0.00001" izz="0.00001"
+                     ixy="0.0" ixz="0.0" iyz="0.0" />
+
+    <!-- hifu_right_2 and hifu_right_1: joint parameters -->
+    <xacro:joint_temp parent="hifu_right_2" child="hifu_right_1" type="fixed" xyz="0.00755 -0.001804 0.009492" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}"/>  
+
+    <!-- hifu_right_1 : link parameters -->
+    <xacro:link_temp name="hifu_right_1" xyz="-0.115727 0.045495 0.177278" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.014438073263176789" ixx="0.000010" iyy="0.00001" izz="0.00001"
+                     ixy="0.0" ixz="0.0" iyz="0.0" />
+    
+    <!-- hifu_left_1 and hifu_left_image: joint parameters -->
+    <xacro:joint_temp parent="hifu_left_1" child="hifu_left_image" type="fixed" xyz="-0.01025 -0.008432 0.024755" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}"/>  
+
+    <!-- hifu_left_image : link parameters -->
+    <xacro:link_temp name="hifu_left_image" xyz="0.123445 0.059904 0.152523" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.014438073263176789" ixx="0.000010" iyy="0.00001" izz="0.00001"
+                     ixy="0.0" ixz="0.0" iyz="0.0" />
+    
+    <!-- hifu_right_1 and hifu_right_image: joint parameters -->
+    <xacro:joint_temp parent="hifu_right_1" child="hifu_right_image" type="fixed" xyz="0.024949 -0.007351 0.010606" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}"/>   
+
+    <!-- hifu_right_image : link parameters -->
+    <xacro:link_temp name="hifu_right_image" xyz="-0.140676 0.052846 0.166672" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.014438073263176789" ixx="0.000010" iyy="0.00001" izz="0.00001"
+                     ixy="0.0" ixz="0.0" iyz="0.0" />  
+
+    <!-- hifu_base_link and hifu_cone: joint parameters -->
+    <xacro:joint_temp parent="hifu_base_link" child="hifu_cone" type="fixed" xyz="0.00248 -0.094968 -0.145" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}"/>     
+
+    <!-- hifu_cone : link parameters -->
+    <xacro:link_temp name="hifu_cone" xyz="-0.00248 0.094968 0.145" rpy="0.0 0.0 0.0" mat="white" scale="0.001 0.001 0.001" 
+                     mass="0.014438073263176789" ixx="0.000010" iyy="0.00001" izz="0.00001"
+                     ixy="0.0" ixz="0.0" iyz="0.0" />     
+
+    <link name="focus_point" />
+    <joint name="focus_joint" type="fixed">
+      <origin xyz="0 0 -0.072" rpy="0 0 0"/> 
+      <parent link="hifu_cone"/>
+      <child link="focus_point"/>
+    </joint>
+</robot>

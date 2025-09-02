@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/SetPINFSafetyOutputs.action
+// generated code does not contain a copyright notice
+
+#include "asystr2_interface/msg/PINFSafetyOutput.idl"
+
+module asystr2_interface {
+  module action {
+    struct SetPINFSafetyOutputs_Goal {
+      asystr2_interface::msg::PINFSafetyOutput pinf_safety_output;
+    };
+    struct SetPINFSafetyOutputs_Result {
+      boolean success;
+    };
+    struct SetPINFSafetyOutputs_Feedback {
+      boolean feedback;
+    };
+  };
+};

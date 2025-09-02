@@ -1,0 +1,28 @@
+# StepFlange.action
+# Action definition for step motion of Flange
+
+# Define the goal message
+
+## motiontype: {MoveJoint, MoveTo}
+string motion_type
+
+## delx (in mm): [2,10] U [-10, -2]
+string delx
+## dely (in mm): [2,10] U [-10, -2]
+string dely
+## delz (in mm): [2,10] U [-10, -2]
+string delz
+
+## roll (in degrees): [1,5] U [-5, -1]
+string delroll
+## pitch (in degrees): [1,5] U [-5, -1]
+string delpitch
+## yaw (in degrees): [1,5] U [-5, -1]
+string delyaw
+
+---
+# Define the result message
+string status
+---
+# Define the feedback message
+float64 current_position

@@ -1,0 +1,14 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asystr2_interface/msg/Label.msg
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module msg {
+    struct Label {
+      string type;
+
+      int32 number;
+    };
+  };
+};

@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: a5c_model
+    relative_path: urdf/a5c_model.urdf.xacro
+  srdf:
+    relative_path: config/a5c_model.srdf
+  package_settings:
+    author_name: Gautam
+    author_email: gautambalaji02@gmail.com
+    generated_timestamp: 1707993603
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

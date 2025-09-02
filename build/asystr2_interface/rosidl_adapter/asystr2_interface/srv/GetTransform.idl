@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from asystr2_interface/srv/GetTransform.srv
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/TransformStamped.idl"
+
+module asystr2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "custom_interfaces/srv/GetTransform.srv")
+    struct GetTransform_Request {
+      string source_frame;
+
+      string target_frame;
+    };
+    struct GetTransform_Response {
+      geometry_msgs::msg::TransformStamped transform;
+
+      boolean success;
+
+      string message;
+    };
+  };
+};

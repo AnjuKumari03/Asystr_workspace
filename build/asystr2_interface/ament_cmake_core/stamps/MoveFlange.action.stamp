@@ -1,0 +1,11 @@
+string motion_type
+string traj_type
+TaskSpacePose pose
+float64 rate
+---
+bool success
+TaskSpacePose final_pose
+---
+string motion_type
+TaskSpacePose pose
+float64 rate

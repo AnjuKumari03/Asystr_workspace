@@ -1,0 +1,18 @@
+# JogJoint.action
+# Action definition for jogging a joint
+
+# Define the goal message
+
+## rate : {Fine, Coarse}
+## target_joint : {1,2,3,4,5,6}
+## direction : {Positive_direction, Negative_direction}
+
+int32 step_type
+int32 target_joint
+int32 direction
+---
+# Define the result message
+string status
+---
+# Define the feedback message
+float64 current_position

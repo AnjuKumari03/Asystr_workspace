@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from asystr2_interface/srv/GenerateTrajectory.srv
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "GenerateTrajectory.srv")
+    struct GenerateTrajectory_Request {
+      @verbatim (language="comment", text=
+        "Request message")
+      boolean generate_moveit_trajectory;
+
+      boolean generate_asystr_trajectory;
+    };
+    @verbatim (language="comment", text=
+      "Response message")
+    struct GenerateTrajectory_Response {
+      boolean success;
+    };
+  };
+};

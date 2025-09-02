@@ -1,0 +1,10 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: a3c_model
+    relative_path: urdf/a3c_model.urdf.xacro
+  srdf:
+    relative_path: config/a3c_model.srdf
+  package_settings:
+    author_name: Gautam
+    author_email: gautambalaji02@gmail.com
+    generated_timestamp: 1724410048

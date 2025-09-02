@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asystr2_interface/msg/PINFDigitalInputOutput.msg
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module msg {
+    struct PINFDigitalInputOutput {
+      boolean digital_input_output_1;
+
+      boolean digital_input_output_2;
+
+      boolean digital_input_output_3;
+
+      boolean digital_input_output_4;
+
+      boolean digital_input_output_5;
+
+      boolean digital_input_output_6;
+
+      boolean digital_input_output_7;
+
+      boolean digital_input_output_8;
+
+      boolean digital_input_output_9;
+
+      boolean digital_input_output_10;
+    };
+  };
+};

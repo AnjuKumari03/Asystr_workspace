@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/TapFlange.action
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module action {
+    struct TapFlange_Goal {
+      string axis;
+
+      string tap_type;
+
+      string frame;
+
+      float distance;
+    };
+    @verbatim (language="comment", text=
+      "Define the result message")
+    struct TapFlange_Result {
+      boolean success;
+    };
+    @verbatim (language="comment", text=
+      "Define the feedback message")
+    struct TapFlange_Feedback {
+      double current_position;
+    };
+  };
+};

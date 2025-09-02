@@ -1,0 +1,10 @@
+Spatial arm_spatial
+float32 guide_block_joint
+Temporal joint_1_temporal
+Temporal joint_2_temporal
+Temporal joint_3_temporal
+Temporal joint_4_temporal
+Temporal joint_5_temporal
+Temporal joint_6_temporal    
+Temporal syscon_temporal    
+Temporal arm_temporal

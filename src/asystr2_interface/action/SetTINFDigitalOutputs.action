@@ -1,0 +1,5 @@
+TINFDigitalInputOutput tinf_digital_input_output
+---
+bool success
+---
+bool feedback

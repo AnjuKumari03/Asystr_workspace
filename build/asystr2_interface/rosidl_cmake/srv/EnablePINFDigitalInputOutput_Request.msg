@@ -1,0 +1,2 @@
+# Request message
+PINFDigitalInputOutput pinf_digital_input_output

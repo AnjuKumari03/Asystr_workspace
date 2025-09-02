@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asystr2_interface/msg/RobotState.msg
+// generated code does not contain a copyright notice
+
+#include "asystr2_interface/msg/Spatial.idl"
+#include "asystr2_interface/msg/Temporal.idl"
+
+module asystr2_interface {
+  module msg {
+    struct RobotState {
+      asystr2_interface::msg::Spatial arm_spatial;
+
+      float guide_block_joint;
+
+      asystr2_interface::msg::Temporal joint_1_temporal;
+
+      asystr2_interface::msg::Temporal joint_2_temporal;
+
+      asystr2_interface::msg::Temporal joint_3_temporal;
+
+      asystr2_interface::msg::Temporal joint_4_temporal;
+
+      asystr2_interface::msg::Temporal joint_5_temporal;
+
+      asystr2_interface::msg::Temporal joint_6_temporal;
+
+      asystr2_interface::msg::Temporal syscon_temporal;
+
+      asystr2_interface::msg::Temporal arm_temporal;
+    };
+  };
+};

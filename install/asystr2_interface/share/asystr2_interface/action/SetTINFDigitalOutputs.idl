@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/SetTINFDigitalOutputs.action
+// generated code does not contain a copyright notice
+
+#include "asystr2_interface/msg/TINFDigitalInputOutput.idl"
+
+module asystr2_interface {
+  module action {
+    struct SetTINFDigitalOutputs_Goal {
+      asystr2_interface::msg::TINFDigitalInputOutput tinf_digital_input_output;
+    };
+    struct SetTINFDigitalOutputs_Result {
+      boolean success;
+    };
+    struct SetTINFDigitalOutputs_Feedback {
+      boolean feedback;
+    };
+  };
+};

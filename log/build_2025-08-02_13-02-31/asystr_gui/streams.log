@@ -1,0 +1,153 @@
+[0.022s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui -- -j20 -l20
+[0.123s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.232s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.256s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.258s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.262s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.272s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.280s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.306s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.312s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.380s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.426s] -- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)
+[0.451s] -- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.468s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.479s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.494s] -- Found tf2: 0.25.15 (/opt/ros/humble/share/tf2/cmake)
+[0.497s] -- Found tf2_geometry_msgs: 0.25.15 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[0.499s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.500s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.597s] -- Found asystr2_interface: 1.0.0 (/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/cmake)
+[0.618s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.670s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.670s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/include>
+[0.670s] -- Configured cppcheck exclude dirs and/or files: 
+[0.671s] -- Added test 'lint_cmake' to check CMake code style
+[0.672s] -- Added test 'uncrustify' to check C / C++ code style
+[0.672s] -- Configured uncrustify additional arguments: 
+[0.672s] -- Added test 'xmllint' to check XML markup files
+[0.673s] -- Configuring done
+[0.735s] -- Generating done
+[0.739s] -- Build files have been written to: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui
+[0.767s] [  1%] [34m[1mAutomatic UIC for target asystr_gui[0m
+[0.783s] [  1%] Built target asystr_gui_autogen
+[0.820s] [35m[1mConsolidate compiler generated dependencies of target asystr_gui[0m
+[0.861s] [  3%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtAttribute.cpp.o[0m
+[0.872s] [  4%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtIdentity.cpp.o[0m
+[0.873s] [  6%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtFeature.cpp.o[0m
+[0.877s] [  7%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtState.cpp.o[0m
+[0.878s] [  9%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtEntity.cpp.o[0m
+[0.881s] [ 10%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Feature.cpp.o[0m
+[0.881s] [ 12%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Attribute.cpp.o[0m
+[0.881s] [ 15%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/State.cpp.o[0m
+[0.881s] [ 15%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Identity.cpp.o[0m
+[0.881s] [ 17%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtActivity.cpp.o[0m
+[0.882s] [ 18%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Entity.cpp.o[0m
+[0.882s] [ 20%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtProperties.cpp.o[0m
+[0.883s] [ 21%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Properties.cpp.o[0m
+[0.884s] [ 23%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Activity.cpp.o[0m
+[0.900s] [ 28%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/JogActionClient.cpp.o[0m
+[0.900s] [ 28%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Objects/Main.cpp.o[0m
+[0.900s] [ 28%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/ExecuteTrajClient.cpp.o[0m
+[0.900s] [ 29%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/PoseCaptureService.cpp.o[0m
+[0.902s] [ 31%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/ModifyPoseClient.cpp.o[0m
+[0.904s] [ 32%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/GenerateTrajectoryClient.cpp.o[0m
+[1.335s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/DNA/Feature.cpp:[m[K In constructor ‘[01m[KPose::Pose(std::string, Attribute**)[m[K’:
+[1.335s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/DNA/Feature.cpp:22:24:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kinput_tag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.335s]    22 | Pose::Pose([01;35m[Kstd::string input_tag[m[K, Attribute *pose_attribute_array[20]) {
+[1.335s]       |            [01;35m[K~~~~~~~~~~~~^~~~~~~~~[m[K
+[1.351s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/DNA/Identity.cpp:[m[K In member function ‘[01m[Kvoid Identity::set_content(std::string)[m[K’:
+[1.351s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/DNA/Identity.cpp:25:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KDatatag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.351s]    25 | void Identity::set_content([01;35m[Kstd::string Datatag[m[K){
+[1.352s]       |                            [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[1.352s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/DNA/Identity.cpp:[m[K In member function ‘[01m[Kvoid Identity::set_content(int, std::string)[m[K’:
+[1.352s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/DNA/Identity.cpp:29:32:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KserialNum[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.352s]    29 | void Identity::set_content([01;35m[Kint serialNum[m[K, std::string Datatag){
+[1.352s]       |                            [01;35m[K~~~~^~~~~~~~~[m[K
+[1.352s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/DNA/Identity.cpp:29:55:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KDatatag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.352s]    29 | void Identity::set_content(int serialNum, [01;35m[Kstd::string Datatag[m[K){
+[1.352s]       |                                           [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[1.422s] [ 34%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtAttribute.cpp.o[0m
+[1.433s] [ 35%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtFeature.cpp.o[0m
+[1.434s] [ 37%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtActivity.cpp.o[0m
+[1.445s] [ 39%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtIdentity.cpp.o[0m
+[1.459s] [ 40%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtEntity.cpp.o[0m
+[1.475s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/DNA/Attribute.cpp:[m[K In constructor ‘[01m[KUID::UID(std::string, int)[m[K’:
+[1.475s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/DNA/Attribute.cpp:154:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kserial_num[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.475s]   154 | UID::UID(std::string tag, [01;35m[Kint serial_num[m[K) : Attribute(tag){
+[1.475s]       |                           [01;35m[K~~~~^~~~~~~~~~[m[K
+[1.515s] [ 42%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/moc_JogActionClient.cpp.o[0m
+[2.702s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtAttribute.cpp:[m[K In member function ‘[01m[Kvirtual void QtAttribute::setModel(Attribute*)[m[K’:
+[2.703s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtAttribute.cpp:10:39:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kattribute[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.703s]    10 | void QtAttribute::setModel([01;35m[KAttribute *attribute[m[K){
+[2.703s]       |                            [01;35m[K~~~~~~~~~~~^~~~~~~~~[m[K
+[2.712s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtAttribute.cpp:[m[K In member function ‘[01m[Kvoid QtRange::setModel(Range*)[m[K’:
+[2.712s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtAttribute.cpp:158:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krange[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.712s]   158 | void QtRange::setModel([01;35m[KRange *range[m[K){
+[2.713s]       |                        [01;35m[K~~~~~~~^~~~~[m[K
+[4.241s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/ModifyPoseClient.cpp:[m[K In member function ‘[01m[Kvoid ModifyPose::modify_pose_Request(std::string, float*, float*, std::string, std::string)[m[K’:
+[4.241s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/ModifyPoseClient.cpp:10:121:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Klabel[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.241s]    10 | void ModifyPose::modify_pose_Request(std::string tag,float pose[6], float joint_angles[6], std::string UID, [01;35m[Kstd::string label[m[K){
+[4.241s]       |                                                                                                             [01;35m[K~~~~~~~~~~~~^~~~~[m[K
+[6.425s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtFeature.cpp:[m[K In constructor ‘[01m[KQtFrame::QtFrame(QtAttribute**)[m[K’:
+[6.426s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtFeature.cpp:552:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KQtattribute_array[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.426s]   552 | QtFrame::QtFrame([01;35m[KQtAttribute *Qtattribute_array[20][m[K) {
+[6.426s]       |                  [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[6.434s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtFeature.cpp:[m[K In member function ‘[01m[Kvoid QtTrajectory::setModel(Trajectory*)[m[K’:
+[6.434s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtFeature.cpp:678:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktrajectories[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.434s]   678 | void QtTrajectory::setModel([01;35m[KTrajectory trajectories[5][m[K){
+[6.434s]       |                             [01;35m[K~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[6.795s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:[m[K In constructor ‘[01m[KQtProperties::QtProperties(QtAttribute**)[m[K’:
+[6.795s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:3:41:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KProperty_attribute_array[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.795s]     3 | QtProperties::QtProperties([01;35m[KQtAttribute *Property_attribute_array[][m[K){
+[6.798s]       |                            [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.799s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:[m[K In constructor ‘[01m[KQtProperties::QtProperties(QtFeature**)[m[K’:
+[6.799s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:9:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kproperty_children[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.799s]     9 | QtProperties::QtProperties([01;35m[KQtFeature **property_children[m[K){
+[6.799s]       |                            [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[6.799s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:[m[K In member function ‘[01m[Kvoid QtProperties::setModel(Properties*)[m[K’:
+[6.799s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtProperties.cpp:16:41:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kproperties[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.799s]    16 | void QtProperties::setModel([01;35m[KProperties *properties[m[K){
+[6.799s]       |                             [01;35m[K~~~~~~~~~~~~^~~~~~~~~~[m[K
+[6.960s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtActivity.cpp:[m[K In function ‘[01m[Kvoid QtLogger::myMessageHandler(QtMsgType, const QMessageLogContext&, const QString&)[m[K’:
+[6.960s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Classes/View/QtActivity.cpp:21:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.960s]    21 | void myMessageHandler([01;35m[KQtMsgType type[m[K, const QMessageLogContext &context, const QString &msg)
+[6.960s]       |                       [01;35m[K~~~~~~~~~~^~~~[m[K
+[9.550s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Objects/Main.cpp:[m[K In function ‘[01m[Kvoid qt_logging::myMessageHandler(QtMsgType, const QMessageLogContext&, const QString&)[m[K’:
+[9.550s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Objects/Main.cpp:66:12:[m[K [01;35m[Kwarning: [m[Kenumeration value ‘[01m[KQtInfoMsg[m[K’ not handled in switch [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wswitch-Wswitch]8;;[m[K]
+[9.550s]    66 |     switch [01;35m[K([m[Ktype) {
+[9.550s]       |            [01;35m[K^[m[K
+[10.213s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Objects/Main.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[10.215s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Objects/Main.cpp:640:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KhelpMenu[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[10.215s]   640 |     QMenu *[01;35m[KhelpMenu[m[K = menubar->addMenu("Help");
+[10.215s]       |            [01;35m[K^~~~~~~~[m[K
+[10.215s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Objects/Main.cpp:642:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KGrippermenu[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[10.215s]   642 |     QMenu *[01;35m[KGrippermenu[m[K = settingsMenu->addMenu("Gripper");
+[10.215s]       |            [01;35m[K^~~~~~~~~~~[m[K
+[10.215s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/src/Objects/Main.cpp:644:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kpayloadentry[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[10.215s]   644 |     QAction *[01;35m[Kpayloadentry[m[K = settingsMenu->addAction("Payload");
+[10.215s]       |              [01;35m[K^~~~~~~~~~~~[m[K
+[21.833s] [ 43%] [32m[1mLinking CXX executable asystr_gui[0m
+[22.915s] [100%] Built target asystr_gui
+[22.922s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui -- -j20 -l20
+[22.923s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui
+[22.929s] -- Install configuration: ""
+[22.930s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/asystr_gui/asystr_gui
+[22.935s] -- Set runtime path of "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/asystr_gui/asystr_gui" to ""
+[22.935s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/package_run_dependencies/asystr_gui
+[22.935s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/parent_prefix_path/asystr_gui
+[22.935s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/ament_prefix_path.sh
+[22.935s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/ament_prefix_path.dsv
+[22.935s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/path.sh
+[22.935s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/path.dsv
+[22.935s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.bash
+[22.935s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.sh
+[22.935s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.zsh
+[22.935s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.dsv
+[22.935s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.dsv
+[22.935s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/packages/asystr_gui
+[22.936s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/ament_cmake_export_dependencies-extras.cmake
+[22.936s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/asystr_guiConfig.cmake
+[22.936s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/asystr_guiConfig-version.cmake
+[22.936s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.xml
+[22.937s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui

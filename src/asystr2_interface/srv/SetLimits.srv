@@ -1,0 +1,11 @@
+#SetLimits.srv
+SetTaskSpaceLimits task_space_limits
+SetJointSpaceLimits joint_1_space_limits
+SetJointSpaceLimits joint_2_space_limits
+SetJointSpaceLimits joint_3_space_limits
+SetJointSpaceLimits joint_4_space_limits
+SetJointSpaceLimits joint_5_space_limits
+SetJointSpaceLimits joint_6_space_limits
+---
+bool success
+string message

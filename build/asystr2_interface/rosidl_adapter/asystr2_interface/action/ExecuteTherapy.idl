@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/ExecuteTherapy.action
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module action {
+    @verbatim (language="comment", text=
+      "ExecuteTherapy.action" "\n"
+      "Action definition for executing therapy behavior")
+    struct ExecuteTherapy_Goal {
+      uint8 structure_needs_at_least_one_member;
+    };
+    @verbatim (language="comment", text=
+      "Define the result message")
+    struct ExecuteTherapy_Result {
+      string status;
+    };
+    @verbatim (language="comment", text=
+      "Define the feedback message")
+    struct ExecuteTherapy_Feedback {
+      double feedback;
+    };
+  };
+};

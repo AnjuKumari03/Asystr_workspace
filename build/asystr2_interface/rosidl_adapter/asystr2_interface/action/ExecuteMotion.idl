@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/ExecuteMotion.action
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module action {
+    @verbatim (language="comment", text=
+      "ExecuteTrajectory.action" "\n"
+      "Action definition for executing a Moveit Trajectory")
+    struct ExecuteMotion_Goal {
+      string traj_file_path;
+    };
+    struct ExecuteMotion_Result {
+      string status;
+    };
+    struct ExecuteMotion_Feedback {
+      double current_position;
+    };
+  };
+};

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="substrate_station" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link
+    name="substrate_station_base_link">
+    <inertial>
+      <origin
+        xyz="0.122739314076927 -0.0594585884274745 0.00108124264688182"
+        rpy="0 0 0" />
+      <mass
+        value="0.25028413589242" />
+      <inertia
+        ixx="0.000271592324998254"
+        ixy="2.15798057794442E-07"
+        ixz="7.27888240882882E-07"
+        iyy="0.00129702018834384"
+        iyz="-1.41899066231101E-06"
+        izz="0.0015397554262547" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://a3c_description/meshes/substrate_station/substrate_station_base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://a3c_description/meshes/substrate_station/substrate_station_base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="substrate_to_table" type="fixed">
+    <parent link="base_link"/>
+    <child link="substrate_station_base_link"/>
+    <origin xyz="0.4 -0.1 0.0375" rpy="-1.57 0.0 1.57"/>
+  </joint>
+</robot>

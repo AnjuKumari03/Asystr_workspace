@@ -1,0 +1,10 @@
+bool critical_joint_angle_flag
+bool over_current_flag
+bool gate_driver_fault_flag
+bool tracking_error_flag
+bool steady_state_error_flag
+bool over_temperature_flag
+bool encoder_communication_error_flag
+bool warning_joint_angle_flag
+bool tracking_collision_error_flag
+bool reference_angle_timeout_flag

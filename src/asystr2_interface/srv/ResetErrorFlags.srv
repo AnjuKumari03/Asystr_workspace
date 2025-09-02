@@ -1,0 +1,6 @@
+# ResetErrorFlags.srv
+
+# Request message
+---
+# Response message
+bool success

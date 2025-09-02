@@ -1,0 +1,107 @@
+[0.006s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_temp_gripper_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config
+[0.075s] -- The C compiler identification is GNU 11.4.0
+[0.128s] -- The CXX compiler identification is GNU 11.4.0
+[0.133s] -- Detecting C compiler ABI info
+[0.197s] -- Detecting C compiler ABI info - done
+[0.205s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.205s] -- Detecting C compile features
+[0.206s] -- Detecting C compile features - done
+[0.207s] -- Detecting CXX compiler ABI info
+[0.292s] -- Detecting CXX compiler ABI info - done
+[0.300s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.300s] -- Detecting CXX compile features
+[0.301s] -- Detecting CXX compile features - done
+[0.303s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.412s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.467s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.512s] -- Configuring done
+[0.513s] -- Generating done
+[0.514s] -- Build files have been written to: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config
+[0.517s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_temp_gripper_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config
+[0.518s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config -- -j20 -l20
+[0.548s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config -- -j20 -l20
+[0.550s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config
+[0.554s] -- Install configuration: ""
+[0.554s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch
+[0.554s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/laboratory_demo_selva26_06.launch.py
+[0.555s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/__pycache__
+[0.555s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/__pycache__/laboratory_demo.launch.cpython-310.pyc
+[0.555s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/__pycache__/laboratory_demo_selva26_06.launch.cpython-310.pyc
+[0.555s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/gripper_actuator.launch.py
+[0.555s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-30_12-04-01
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-30_12-04-01/events.log
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-30_12-04-01/logger_all.log
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-30_12-02-09
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-30_12-02-09/events.log
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-30_12-02-09/logger_all.log
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-27_14-49-20
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-27_14-49-20/events.log
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-27_14-49-20/logger_all.log
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-30_12-05-09
+[0.556s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-30_12-05-09/events.log
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-30_12-05-09/logger_all.log
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/latest
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-27_15-05-01
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-27_15-05-01/events.log
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-27_15-05-01/logger_all.log
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-26_11-51-02
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-26_11-51-02/events.log
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/build_2025-06-26_11-51-02/logger_all.log
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/COLCON_IGNORE
+[0.557s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/log/latest_build
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/laboratory_demo_fixed.launch.py
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/simple_test.launch.py
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/laboratory_demo.launch.py
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/.colcon_install_layout
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/setup.ps1
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/setup.sh
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/_local_setup_util_sh.py
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/_local_setup_util_ps1.py
+[0.558s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/setup.zsh
+[0.559s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/local_setup.zsh
+[0.559s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/local_setup.bash
+[0.559s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/local_setup.sh
+[0.559s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/COLCON_IGNORE
+[0.559s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/local_setup.ps1
+[0.559s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/install/setup.bash
+[0.559s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/build
+[0.559s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/build/.built_by
+[0.559s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/launch/build/COLCON_IGNORE
+[0.560s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config
+[0.560s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/pilz_cartesian_limits.yaml
+[0.560s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/a3c_temp_gripper.urdf.xacro
+[0.560s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/joint_limits.yaml
+[0.560s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/a3c_temp_gripper.ros2_control.xacro
+[0.560s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/moveit_controllers.yaml
+[0.560s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/ros2_controllers.yaml
+[0.560s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/kinematics.yaml
+[0.560s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/pilz_industrial_motion_planner_planning.yaml
+[0.561s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/initial_positions.yaml
+[0.561s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/a3c_temp_gripper.srdf
+[0.561s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/config/ompl_planning.yaml
+[0.561s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/urdf
+[0.561s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/urdf/gripper.urdf.xacro
+[0.561s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/urdf/gripper_actuator.urdf.xacro
+[0.561s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/urdf/subs_station.urdf.xacro
+[0.561s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/meshes
+[0.561s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/meshes/substrate_station_base_link.dae
+[0.562s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/meshes/substa_link.STL
+[0.562s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/lib/a3c_temp_gripper_config/laboratory_scene
+[0.562s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/ament_index/resource_index/package_run_dependencies/a3c_temp_gripper_config
+[0.562s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/ament_index/resource_index/parent_prefix_path/a3c_temp_gripper_config
+[0.563s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/environment/ament_prefix_path.sh
+[0.563s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/environment/ament_prefix_path.dsv
+[0.563s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/environment/path.sh
+[0.563s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/environment/path.dsv
+[0.563s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/local_setup.bash
+[0.563s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/local_setup.sh
+[0.563s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/local_setup.zsh
+[0.564s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/local_setup.dsv
+[0.564s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.dsv
+[0.564s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/ament_index/resource_index/packages/a3c_temp_gripper_config
+[0.564s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/cmake/a3c_temp_gripper_configConfig.cmake
+[0.564s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/cmake/a3c_temp_gripper_configConfig-version.cmake
+[0.564s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.xml
+[0.566s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config

@@ -1,0 +1,28 @@
+[0.016s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation -- -j20 -l20
+[0.040s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation -- -j20 -l20
+[0.049s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation
+[0.057s] -- Install configuration: ""
+[0.057s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//worlds
+[0.057s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//worlds/laboratory_world.world
+[0.057s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//models
+[0.057s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//launch
+[0.057s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//launch/laboratory_world.launch.py
+[0.057s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//config
+[0.057s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//config/equipment_positions.yaml
+[0.057s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//urdf
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/ament_index/resource_index/package_run_dependencies/laboratory_simulation
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/ament_index/resource_index/parent_prefix_path/laboratory_simulation
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/environment/ament_prefix_path.sh
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/environment/ament_prefix_path.dsv
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/environment/path.sh
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/environment/path.dsv
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/local_setup.bash
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/local_setup.sh
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/local_setup.zsh
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/local_setup.dsv
+[0.058s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.dsv
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/ament_index/resource_index/packages/laboratory_simulation
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/cmake/laboratory_simulationConfig.cmake
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/cmake/laboratory_simulationConfig-version.cmake
+[0.058s] -- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.xml
+[0.107s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation

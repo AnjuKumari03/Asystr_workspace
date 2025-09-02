@@ -1,0 +1,779 @@
+[0.055s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--executor', 'sequential']
+[0.055s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='sequential', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x777b954a5750>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x777b955a3100>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x777b955a3100>>, mixin_verb=('build',))
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.132s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr2_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr2_interface) by extension 'ignore'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr2_interface) by extension 'ignore_ament_install'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr2_interface) by extensions ['colcon_pkg']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr2_interface) by extension 'colcon_pkg'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr2_interface) by extensions ['colcon_meta']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr2_interface) by extension 'colcon_meta'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr2_interface) by extensions ['ros']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr2_interface) by extension 'ros'
+[0.140s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asystr2_interface' with type 'ros.ament_cmake' and name 'asystr2_interface'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_gui) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_gui) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_gui) by extension 'ignore_ament_install'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_gui) by extensions ['colcon_pkg']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_gui) by extension 'colcon_pkg'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_gui) by extensions ['colcon_meta']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_gui) by extension 'colcon_meta'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_gui) by extensions ['ros']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_gui) by extension 'ros'
+[0.141s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asystr_gui' with type 'ros.ament_cmake' and name 'asystr_gui'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extension 'ros'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extensions ['cmake', 'python']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extension 'cmake'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extension 'python'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extensions ['python_setup_py']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models) by extension 'python_setup_py'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model) by extension 'ros'
+[0.141s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asystr_models/a3c_model' with type 'ros.ament_cmake' and name 'a3c_model'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model_config) by extensions ['ignore', 'ignore_ament_install']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model_config) by extension 'ignore'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model_config) by extension 'ignore_ament_install'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model_config) by extensions ['colcon_pkg']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model_config) by extension 'colcon_pkg'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model_config) by extensions ['colcon_meta']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model_config) by extension 'colcon_meta'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model_config) by extensions ['ros']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_model_config) by extension 'ros'
+[0.142s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asystr_models/a3c_model_config' with type 'ros.ament_cmake' and name 'a3c_model_config'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_temp_gripper_config) by extensions ['ignore', 'ignore_ament_install']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_temp_gripper_config) by extension 'ignore'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_temp_gripper_config) by extension 'ignore_ament_install'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_temp_gripper_config) by extensions ['colcon_pkg']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_temp_gripper_config) by extension 'colcon_pkg'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_temp_gripper_config) by extensions ['colcon_meta']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_temp_gripper_config) by extension 'colcon_meta'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_temp_gripper_config) by extensions ['ros']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a3c_temp_gripper_config) by extension 'ros'
+[0.143s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asystr_models/a3c_temp_gripper_config' with type 'ros.ament_cmake' and name 'a3c_temp_gripper_config'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model) by extensions ['colcon_pkg']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model) by extension 'colcon_pkg'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model) by extensions ['colcon_meta']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model) by extension 'colcon_meta'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model) by extensions ['ros']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model) by extension 'ros'
+[0.143s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asystr_models/a5c_model' with type 'ros.ament_cmake' and name 'a5c_model'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model_config) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model_config) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model_config) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model_config) by extensions ['colcon_pkg']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model_config) by extension 'colcon_pkg'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model_config) by extensions ['colcon_meta']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model_config) by extension 'colcon_meta'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model_config) by extensions ['ros']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_models/a5c_model_config) by extension 'ros'
+[0.144s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asystr_models/a5c_model_config' with type 'ros.ament_cmake' and name 'a5c_model_config'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extension 'ros'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extensions ['cmake', 'python']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extension 'cmake'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extension 'python'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extensions ['python_setup_py']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2) by extension 'python_setup_py'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/axc_circular_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/axc_circular_planner) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/axc_circular_planner) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/axc_circular_planner) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/axc_circular_planner) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/axc_circular_planner) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/axc_circular_planner) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/axc_circular_planner) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/axc_circular_planner) by extension 'ros'
+[0.144s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asystr_moveit2/axc_circular_planner' with type 'ros.ament_cmake' and name 'axc_circular_planner'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/moveit_cards) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/moveit_cards) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/moveit_cards) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/moveit_cards) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/moveit_cards) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/moveit_cards) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/moveit_cards) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/moveit_cards) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/asystr_moveit2/moveit_cards) by extension 'ros'
+[0.145s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asystr_moveit2/moveit_cards' with type 'ros.ament_cmake' and name 'moveit_cards'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/laboratory_simulation) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/laboratory_simulation) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/laboratory_simulation) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/laboratory_simulation) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/laboratory_simulation) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/laboratory_simulation) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/laboratory_simulation) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/laboratory_simulation) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/laboratory_simulation) by extension 'ros'
+[0.145s] DEBUG:colcon.colcon_core.package_identification:Package 'src/laboratory_simulation' with type 'ros.ament_cmake' and name 'laboratory_simulation'
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.162s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install
+[0.162s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 302 installed packages in /opt/ros/humble
+[0.163s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.179s] Level 5:colcon.colcon_core.verb:set package 'a3c_model' build argument 'cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a3c_model' build argument 'cmake_target' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a3c_model' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a3c_model' build argument 'cmake_clean_cache' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a3c_model' build argument 'cmake_clean_first' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a3c_model' build argument 'cmake_force_configure' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a3c_model' build argument 'ament_cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a3c_model' build argument 'catkin_cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a3c_model' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.180s] DEBUG:colcon.colcon_core.verb:Building package 'a3c_model' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model', 'symlink_install': False, 'test_result_base': None}
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a5c_model' build argument 'cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a5c_model' build argument 'cmake_target' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a5c_model' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a5c_model' build argument 'cmake_clean_cache' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a5c_model' build argument 'cmake_clean_first' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a5c_model' build argument 'cmake_force_configure' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a5c_model' build argument 'ament_cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a5c_model' build argument 'catkin_cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'a5c_model' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.180s] DEBUG:colcon.colcon_core.verb:Building package 'a5c_model' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model', 'symlink_install': False, 'test_result_base': None}
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr2_interface' build argument 'cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr2_interface' build argument 'cmake_target' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr2_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr2_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr2_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr2_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr2_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr2_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr2_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.180s] DEBUG:colcon.colcon_core.verb:Building package 'asystr2_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr2_interface', 'symlink_install': False, 'test_result_base': None}
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr_gui' build argument 'cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr_gui' build argument 'cmake_target' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr_gui' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr_gui' build argument 'cmake_clean_cache' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr_gui' build argument 'cmake_clean_first' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr_gui' build argument 'cmake_force_configure' from command line to 'False'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr_gui' build argument 'ament_cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr_gui' build argument 'catkin_cmake_args' from command line to 'None'
+[0.180s] Level 5:colcon.colcon_core.verb:set package 'asystr_gui' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.180s] DEBUG:colcon.colcon_core.verb:Building package 'asystr_gui' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui', 'symlink_install': False, 'test_result_base': None}
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'axc_circular_planner' build argument 'cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'axc_circular_planner' build argument 'cmake_target' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'axc_circular_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'axc_circular_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'axc_circular_planner' build argument 'cmake_clean_first' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'axc_circular_planner' build argument 'cmake_force_configure' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'axc_circular_planner' build argument 'ament_cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'axc_circular_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'axc_circular_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.181s] DEBUG:colcon.colcon_core.verb:Building package 'axc_circular_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/axc_circular_planner', 'symlink_install': False, 'test_result_base': None}
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'laboratory_simulation' build argument 'cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'laboratory_simulation' build argument 'cmake_target' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'laboratory_simulation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'laboratory_simulation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'laboratory_simulation' build argument 'cmake_clean_first' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'laboratory_simulation' build argument 'cmake_force_configure' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'laboratory_simulation' build argument 'ament_cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'laboratory_simulation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'laboratory_simulation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.181s] DEBUG:colcon.colcon_core.verb:Building package 'laboratory_simulation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/laboratory_simulation', 'symlink_install': False, 'test_result_base': None}
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'moveit_cards' build argument 'cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'moveit_cards' build argument 'cmake_target' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'moveit_cards' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'moveit_cards' build argument 'cmake_clean_cache' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'moveit_cards' build argument 'cmake_clean_first' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'moveit_cards' build argument 'cmake_force_configure' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'moveit_cards' build argument 'ament_cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'moveit_cards' build argument 'catkin_cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'moveit_cards' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.181s] DEBUG:colcon.colcon_core.verb:Building package 'moveit_cards' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards', 'symlink_install': False, 'test_result_base': None}
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'a3c_model_config' build argument 'cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'a3c_model_config' build argument 'cmake_target' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'a3c_model_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'a3c_model_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'a3c_model_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'a3c_model_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'a3c_model_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'a3c_model_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.181s] Level 5:colcon.colcon_core.verb:set package 'a3c_model_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.181s] DEBUG:colcon.colcon_core.verb:Building package 'a3c_model_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model_config', 'symlink_install': False, 'test_result_base': None}
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a3c_temp_gripper_config' build argument 'cmake_args' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a3c_temp_gripper_config' build argument 'cmake_target' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a3c_temp_gripper_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a3c_temp_gripper_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a3c_temp_gripper_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a3c_temp_gripper_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a3c_temp_gripper_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a3c_temp_gripper_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a3c_temp_gripper_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.182s] DEBUG:colcon.colcon_core.verb:Building package 'a3c_temp_gripper_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_temp_gripper_config', 'symlink_install': False, 'test_result_base': None}
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a5c_model_config' build argument 'cmake_args' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a5c_model_config' build argument 'cmake_target' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a5c_model_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a5c_model_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a5c_model_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a5c_model_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a5c_model_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a5c_model_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.182s] Level 5:colcon.colcon_core.verb:set package 'a5c_model_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.182s] DEBUG:colcon.colcon_core.verb:Building package 'a5c_model_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config', 'merge_install': False, 'path': '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model_config', 'symlink_install': False, 'test_result_base': None}
+[0.182s] INFO:colcon.colcon_core.executor:Executing jobs using 'sequential' executor
+[0.183s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a3c_model'
+[0.183s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model' with build type 'ament_cmake'
+[0.183s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model'
+[0.184s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.184s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.184s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.190s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model
+[0.709s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model
+[0.709s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model -- -j20 -l20
+[0.741s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model -- -j20 -l20
+[0.756s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model
+[0.785s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a3c_model)
+[0.785s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model
+[0.786s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model' for CMake module files
+[0.786s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model' for CMake config files
+[0.786s] Level 1:colcon.colcon_core.shell:create_environment_hook('a3c_model', 'cmake_prefix_path')
+[0.786s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/hook/cmake_prefix_path.ps1'
+[0.787s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/hook/cmake_prefix_path.dsv'
+[0.787s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/hook/cmake_prefix_path.sh'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/bin'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/lib/pkgconfig/a3c_model.pc'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/lib/python3.10/site-packages'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/bin'
+[0.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.ps1'
+[0.788s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.dsv'
+[0.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.sh'
+[0.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.bash'
+[0.789s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.zsh'
+[0.789s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/colcon-core/packages/a3c_model)
+[0.789s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a3c_model)
+[0.789s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model' for CMake module files
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model' for CMake config files
+[0.790s] Level 1:colcon.colcon_core.shell:create_environment_hook('a3c_model', 'cmake_prefix_path')
+[0.790s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/hook/cmake_prefix_path.ps1'
+[0.790s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/hook/cmake_prefix_path.dsv'
+[0.790s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/hook/cmake_prefix_path.sh'
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/bin'
+[0.791s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/lib/pkgconfig/a3c_model.pc'
+[0.791s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/lib/python3.10/site-packages'
+[0.791s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/bin'
+[0.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.ps1'
+[0.791s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.dsv'
+[0.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.sh'
+[0.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.bash'
+[0.792s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.zsh'
+[0.792s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/colcon-core/packages/a3c_model)
+[0.792s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a3c_model' finished with '0'
+[0.792s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a5c_model'
+[0.792s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model' with build type 'ament_cmake'
+[0.792s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model'
+[0.792s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.792s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model
+[1.299s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model
+[1.299s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model -- -j20 -l20
+[1.332s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model -- -j20 -l20
+[1.333s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model
+[1.435s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a5c_model)
+[1.435s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model' for CMake module files
+[1.436s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model
+[1.436s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model' for CMake config files
+[1.436s] Level 1:colcon.colcon_core.shell:create_environment_hook('a5c_model', 'cmake_prefix_path')
+[1.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/hook/cmake_prefix_path.ps1'
+[1.436s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/hook/cmake_prefix_path.dsv'
+[1.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/hook/cmake_prefix_path.sh'
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/bin'
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/lib/pkgconfig/a5c_model.pc'
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/lib/python3.10/site-packages'
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/bin'
+[1.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.ps1'
+[1.437s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.dsv'
+[1.438s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.sh'
+[1.438s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.bash'
+[1.438s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.zsh'
+[1.438s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/colcon-core/packages/a5c_model)
+[1.438s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a5c_model)
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model' for CMake module files
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model' for CMake config files
+[1.439s] Level 1:colcon.colcon_core.shell:create_environment_hook('a5c_model', 'cmake_prefix_path')
+[1.439s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/hook/cmake_prefix_path.ps1'
+[1.439s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/hook/cmake_prefix_path.dsv'
+[1.439s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/hook/cmake_prefix_path.sh'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/bin'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/lib/pkgconfig/a5c_model.pc'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/lib/python3.10/site-packages'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/bin'
+[1.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.ps1'
+[1.440s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.dsv'
+[1.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.sh'
+[1.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.bash'
+[1.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/a5c_model/package.zsh'
+[1.441s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model/share/colcon-core/packages/a5c_model)
+[1.441s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a5c_model' finished with '0'
+[1.441s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'asystr2_interface'
+[1.441s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr2_interface' with build type 'ament_cmake'
+[1.441s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr2_interface'
+[1.441s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.441s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.445s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface -- -j20 -l20
+[1.711s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface -- -j20 -l20
+[1.713s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface
+[1.769s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(asystr2_interface)
+[1.769s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface' for CMake module files
+[1.769s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr2_interface
+[1.769s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface' for CMake config files
+[1.770s] Level 1:colcon.colcon_core.shell:create_environment_hook('asystr2_interface', 'cmake_prefix_path')
+[1.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/cmake_prefix_path.ps1'
+[1.770s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/cmake_prefix_path.dsv'
+[1.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/cmake_prefix_path.sh'
+[1.771s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/lib'
+[1.771s] Level 1:colcon.colcon_core.shell:create_environment_hook('asystr2_interface', 'ld_library_path_lib')
+[1.771s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/ld_library_path_lib.ps1'
+[1.771s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/ld_library_path_lib.dsv'
+[1.771s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/ld_library_path_lib.sh'
+[1.771s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/bin'
+[1.771s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/lib/pkgconfig/asystr2_interface.pc'
+[1.771s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/lib/python3.10/site-packages'
+[1.772s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/bin'
+[1.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.ps1'
+[1.772s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.dsv'
+[1.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.sh'
+[1.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.bash'
+[1.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.zsh'
+[1.773s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/colcon-core/packages/asystr2_interface)
+[1.773s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(asystr2_interface)
+[1.773s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface' for CMake module files
+[1.773s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface' for CMake config files
+[1.773s] Level 1:colcon.colcon_core.shell:create_environment_hook('asystr2_interface', 'cmake_prefix_path')
+[1.774s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/cmake_prefix_path.ps1'
+[1.774s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/cmake_prefix_path.dsv'
+[1.774s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/cmake_prefix_path.sh'
+[1.774s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/lib'
+[1.774s] Level 1:colcon.colcon_core.shell:create_environment_hook('asystr2_interface', 'ld_library_path_lib')
+[1.774s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/ld_library_path_lib.ps1'
+[1.774s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/ld_library_path_lib.dsv'
+[1.775s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/hook/ld_library_path_lib.sh'
+[1.775s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/bin'
+[1.775s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/lib/pkgconfig/asystr2_interface.pc'
+[1.775s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/lib/python3.10/site-packages'
+[1.775s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/bin'
+[1.775s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.ps1'
+[1.775s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.dsv'
+[1.776s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.sh'
+[1.776s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.bash'
+[1.776s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/package.zsh'
+[1.776s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/colcon-core/packages/asystr2_interface)
+[1.776s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'asystr2_interface' finished with '0'
+[1.776s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'asystr_gui'
+[1.776s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui' with build type 'ament_cmake'
+[1.776s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui'
+[1.777s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.777s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.781s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui
+[3.254s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui
+[3.255s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui -- -j20 -l20
+[18.949s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui -- -j20 -l20
+[18.950s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui
+[18.963s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(asystr_gui)
+[18.963s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui
+[18.963s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui' for CMake module files
+[18.964s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui' for CMake config files
+[18.964s] Level 1:colcon.colcon_core.shell:create_environment_hook('asystr_gui', 'cmake_prefix_path')
+[18.964s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/hook/cmake_prefix_path.ps1'
+[18.965s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/hook/cmake_prefix_path.dsv'
+[18.965s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/hook/cmake_prefix_path.sh'
+[18.966s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib'
+[18.966s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/bin'
+[18.966s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/pkgconfig/asystr_gui.pc'
+[18.966s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/python3.10/site-packages'
+[18.966s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/bin'
+[18.967s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.ps1'
+[18.967s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.dsv'
+[18.967s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.sh'
+[18.968s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.bash'
+[18.968s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.zsh'
+[18.968s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/colcon-core/packages/asystr_gui)
+[18.968s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(asystr_gui)
+[18.969s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui' for CMake module files
+[18.969s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui' for CMake config files
+[18.969s] Level 1:colcon.colcon_core.shell:create_environment_hook('asystr_gui', 'cmake_prefix_path')
+[18.969s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/hook/cmake_prefix_path.ps1'
+[18.969s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/hook/cmake_prefix_path.dsv'
+[18.970s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/hook/cmake_prefix_path.sh'
+[18.970s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib'
+[18.970s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/bin'
+[18.970s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/pkgconfig/asystr_gui.pc'
+[18.971s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/python3.10/site-packages'
+[18.971s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/bin'
+[18.971s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.ps1'
+[18.972s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.dsv'
+[18.972s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.sh'
+[18.972s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.bash'
+[18.973s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.zsh'
+[18.973s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/colcon-core/packages/asystr_gui)
+[18.973s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'asystr_gui' finished with '0'
+[18.973s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'axc_circular_planner'
+[18.973s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/axc_circular_planner' with build type 'ament_cmake'
+[18.973s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/axc_circular_planner'
+[18.973s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[18.973s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.979s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/axc_circular_planner -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner
+[21.046s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/axc_circular_planner -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner
+[21.048s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner -- -j20 -l20
+[27.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner -- -j20 -l20
+[27.216s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner
+[27.223s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(axc_circular_planner)
+[27.223s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/axc_circular_planner
+[27.224s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner' for CMake module files
+[27.225s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner' for CMake config files
+[27.225s] Level 1:colcon.colcon_core.shell:create_environment_hook('axc_circular_planner', 'cmake_prefix_path')
+[27.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/hook/cmake_prefix_path.ps1'
+[27.226s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/hook/cmake_prefix_path.dsv'
+[27.226s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/hook/cmake_prefix_path.sh'
+[27.226s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/lib'
+[27.226s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/bin'
+[27.227s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/lib/pkgconfig/axc_circular_planner.pc'
+[27.227s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/lib/python3.10/site-packages'
+[27.227s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/bin'
+[27.227s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.ps1'
+[27.228s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.dsv'
+[27.228s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.sh'
+[27.228s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.bash'
+[27.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.zsh'
+[27.229s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/colcon-core/packages/axc_circular_planner)
+[27.230s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(axc_circular_planner)
+[27.230s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner' for CMake module files
+[27.230s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner' for CMake config files
+[27.230s] Level 1:colcon.colcon_core.shell:create_environment_hook('axc_circular_planner', 'cmake_prefix_path')
+[27.231s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/hook/cmake_prefix_path.ps1'
+[27.231s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/hook/cmake_prefix_path.dsv'
+[27.231s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/hook/cmake_prefix_path.sh'
+[27.232s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/lib'
+[27.232s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/bin'
+[27.232s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/lib/pkgconfig/axc_circular_planner.pc'
+[27.233s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/lib/python3.10/site-packages'
+[27.233s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/bin'
+[27.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.ps1'
+[27.234s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.dsv'
+[27.234s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.sh'
+[27.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.bash'
+[27.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/axc_circular_planner/package.zsh'
+[27.235s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/axc_circular_planner/share/colcon-core/packages/axc_circular_planner)
+[27.236s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'axc_circular_planner' finished with '0'
+[27.236s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'laboratory_simulation'
+[27.236s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/laboratory_simulation' with build type 'ament_cmake'
+[27.236s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/laboratory_simulation'
+[27.236s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[27.236s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[27.246s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/laboratory_simulation -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation
+[27.783s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/laboratory_simulation -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation
+[27.783s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation -- -j20 -l20
+[27.816s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation -- -j20 -l20
+[27.818s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation
+[27.828s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(laboratory_simulation)
+[27.828s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/laboratory_simulation
+[27.829s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation' for CMake module files
+[27.829s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation' for CMake config files
+[27.829s] Level 1:colcon.colcon_core.shell:create_environment_hook('laboratory_simulation', 'cmake_prefix_path')
+[27.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/hook/cmake_prefix_path.ps1'
+[27.829s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/hook/cmake_prefix_path.dsv'
+[27.830s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/hook/cmake_prefix_path.sh'
+[27.830s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/bin'
+[27.830s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/lib/pkgconfig/laboratory_simulation.pc'
+[27.830s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/lib/python3.10/site-packages'
+[27.830s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/bin'
+[27.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.ps1'
+[27.831s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.dsv'
+[27.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.sh'
+[27.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.bash'
+[27.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.zsh'
+[27.832s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/colcon-core/packages/laboratory_simulation)
+[27.832s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(laboratory_simulation)
+[27.832s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation' for CMake module files
+[27.833s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation' for CMake config files
+[27.833s] Level 1:colcon.colcon_core.shell:create_environment_hook('laboratory_simulation', 'cmake_prefix_path')
+[27.833s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/hook/cmake_prefix_path.ps1'
+[27.833s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/hook/cmake_prefix_path.dsv'
+[27.833s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/hook/cmake_prefix_path.sh'
+[27.834s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/bin'
+[27.834s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/lib/pkgconfig/laboratory_simulation.pc'
+[27.834s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/lib/python3.10/site-packages'
+[27.834s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/bin'
+[27.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.ps1'
+[27.835s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.dsv'
+[27.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.sh'
+[27.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.bash'
+[27.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.zsh'
+[27.836s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/colcon-core/packages/laboratory_simulation)
+[27.837s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'laboratory_simulation' finished with '0'
+[27.837s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'moveit_cards'
+[27.837s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards' with build type 'ament_cmake'
+[27.837s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards'
+[27.837s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[27.837s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[27.844s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards
+[29.800s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards
+[29.801s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards -- -j20 -l20
+[36.185s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards -- -j20 -l20
+[36.185s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards
+[36.193s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit_cards)
+[36.194s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards' for CMake module files
+[36.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards
+[36.194s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards' for CMake config files
+[36.194s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_cards', 'cmake_prefix_path')
+[36.194s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/hook/cmake_prefix_path.ps1'
+[36.195s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/hook/cmake_prefix_path.dsv'
+[36.195s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/hook/cmake_prefix_path.sh'
+[36.195s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib'
+[36.195s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/bin'
+[36.195s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/pkgconfig/moveit_cards.pc'
+[36.195s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/python3.10/site-packages'
+[36.195s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/bin'
+[36.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.ps1'
+[36.196s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.dsv'
+[36.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.sh'
+[36.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.bash'
+[36.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.zsh'
+[36.196s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/colcon-core/packages/moveit_cards)
+[36.197s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit_cards)
+[36.197s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards' for CMake module files
+[36.197s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards' for CMake config files
+[36.197s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_cards', 'cmake_prefix_path')
+[36.197s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/hook/cmake_prefix_path.ps1'
+[36.197s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/hook/cmake_prefix_path.dsv'
+[36.198s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/hook/cmake_prefix_path.sh'
+[36.198s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib'
+[36.198s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/bin'
+[36.198s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/pkgconfig/moveit_cards.pc'
+[36.198s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/python3.10/site-packages'
+[36.198s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/bin'
+[36.198s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.ps1'
+[36.199s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.dsv'
+[36.199s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.sh'
+[36.199s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.bash'
+[36.199s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.zsh'
+[36.200s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/colcon-core/packages/moveit_cards)
+[36.200s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'moveit_cards' finished with '0'
+[36.200s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a3c_model_config'
+[36.200s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model_config' with build type 'ament_cmake'
+[36.200s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model_config'
+[36.200s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[36.200s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[36.206s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config
+[37.917s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_model_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config
+[37.919s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config -- -j20 -l20
+[37.953s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config -- -j20 -l20
+[37.954s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config
+[37.972s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a3c_model_config)
+[37.972s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config' for CMake module files
+[37.973s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model_config
+[37.973s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config' for CMake config files
+[37.973s] Level 1:colcon.colcon_core.shell:create_environment_hook('a3c_model_config', 'cmake_prefix_path')
+[37.974s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/hook/cmake_prefix_path.ps1'
+[37.974s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/hook/cmake_prefix_path.dsv'
+[37.975s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/hook/cmake_prefix_path.sh'
+[37.975s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/bin'
+[37.975s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/lib/pkgconfig/a3c_model_config.pc'
+[37.976s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/lib/python3.10/site-packages'
+[37.976s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/bin'
+[37.976s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.ps1'
+[37.977s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.dsv'
+[37.977s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.sh'
+[37.978s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.bash'
+[37.978s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.zsh'
+[37.979s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/colcon-core/packages/a3c_model_config)
+[37.979s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a3c_model_config)
+[37.979s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config' for CMake module files
+[37.980s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config' for CMake config files
+[37.980s] Level 1:colcon.colcon_core.shell:create_environment_hook('a3c_model_config', 'cmake_prefix_path')
+[37.980s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/hook/cmake_prefix_path.ps1'
+[37.981s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/hook/cmake_prefix_path.dsv'
+[37.981s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/hook/cmake_prefix_path.sh'
+[37.982s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/bin'
+[37.982s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/lib/pkgconfig/a3c_model_config.pc'
+[37.982s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/lib/python3.10/site-packages'
+[37.982s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/bin'
+[37.982s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.ps1'
+[37.983s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.dsv'
+[37.983s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.sh'
+[37.983s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.bash'
+[37.984s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/a3c_model_config/package.zsh'
+[37.984s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model_config/share/colcon-core/packages/a3c_model_config)
+[37.984s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a3c_model_config' finished with '0'
+[37.984s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a3c_temp_gripper_config'
+[37.984s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_temp_gripper_config' with build type 'ament_cmake'
+[37.984s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_temp_gripper_config'
+[37.984s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[37.984s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[37.991s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_temp_gripper_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config
+[38.502s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a3c_temp_gripper_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config
+[38.503s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config -- -j20 -l20
+[38.533s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config -- -j20 -l20
+[38.535s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config
+[38.550s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a3c_temp_gripper_config)
+[38.551s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config' for CMake module files
+[38.552s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_temp_gripper_config
+[38.552s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config' for CMake config files
+[38.553s] Level 1:colcon.colcon_core.shell:create_environment_hook('a3c_temp_gripper_config', 'cmake_prefix_path')
+[38.553s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/hook/cmake_prefix_path.ps1'
+[38.553s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/hook/cmake_prefix_path.dsv'
+[38.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/hook/cmake_prefix_path.sh'
+[38.555s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/lib'
+[38.555s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/bin'
+[38.555s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/lib/pkgconfig/a3c_temp_gripper_config.pc'
+[38.555s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/lib/python3.10/site-packages'
+[38.555s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/bin'
+[38.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.ps1'
+[38.557s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.dsv'
+[38.557s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.sh'
+[38.557s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.bash'
+[38.558s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.zsh'
+[38.558s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/colcon-core/packages/a3c_temp_gripper_config)
+[38.559s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a3c_temp_gripper_config)
+[38.559s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config' for CMake module files
+[38.560s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config' for CMake config files
+[38.560s] Level 1:colcon.colcon_core.shell:create_environment_hook('a3c_temp_gripper_config', 'cmake_prefix_path')
+[38.561s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/hook/cmake_prefix_path.ps1'
+[38.561s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/hook/cmake_prefix_path.dsv'
+[38.561s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/hook/cmake_prefix_path.sh'
+[38.562s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/lib'
+[38.562s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/bin'
+[38.562s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/lib/pkgconfig/a3c_temp_gripper_config.pc'
+[38.562s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/lib/python3.10/site-packages'
+[38.563s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/bin'
+[38.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.ps1'
+[38.564s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.dsv'
+[38.564s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.sh'
+[38.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.bash'
+[38.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/a3c_temp_gripper_config/package.zsh'
+[38.565s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_temp_gripper_config/share/colcon-core/packages/a3c_temp_gripper_config)
+[38.566s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a3c_temp_gripper_config' finished with '0'
+[38.566s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a5c_model_config'
+[38.566s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model_config' with build type 'ament_cmake'
+[38.566s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model_config'
+[38.567s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[38.567s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[38.578s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config
+[39.481s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config
+[39.483s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config -- -j20 -l20
+[39.519s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config -- -j20 -l20
+[39.521s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config
+[39.538s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a5c_model_config)
+[39.538s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config
+[39.539s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config' for CMake module files
+[39.539s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config' for CMake config files
+[39.540s] Level 1:colcon.colcon_core.shell:create_environment_hook('a5c_model_config', 'cmake_prefix_path')
+[39.540s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/hook/cmake_prefix_path.ps1'
+[39.540s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/hook/cmake_prefix_path.dsv'
+[39.541s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/hook/cmake_prefix_path.sh'
+[39.541s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/bin'
+[39.541s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/lib/pkgconfig/a5c_model_config.pc'
+[39.542s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/lib/python3.10/site-packages'
+[39.542s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/bin'
+[39.542s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.ps1'
+[39.543s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.dsv'
+[39.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.sh'
+[39.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.bash'
+[39.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.zsh'
+[39.545s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/colcon-core/packages/a5c_model_config)
+[39.545s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a5c_model_config)
+[39.546s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config' for CMake module files
+[39.546s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config' for CMake config files
+[39.546s] Level 1:colcon.colcon_core.shell:create_environment_hook('a5c_model_config', 'cmake_prefix_path')
+[39.546s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/hook/cmake_prefix_path.ps1'
+[39.547s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/hook/cmake_prefix_path.dsv'
+[39.547s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/hook/cmake_prefix_path.sh'
+[39.547s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/bin'
+[39.547s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/lib/pkgconfig/a5c_model_config.pc'
+[39.548s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/lib/python3.10/site-packages'
+[39.548s] Level 1:colcon.colcon_core.environment:checking '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/bin'
+[39.548s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.ps1'
+[39.548s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.dsv'
+[39.549s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.sh'
+[39.549s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.bash'
+[39.549s] INFO:colcon.colcon_core.shell:Creating package script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.zsh'
+[39.549s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/colcon-core/packages/a5c_model_config)
+[39.550s] DEBUG:colcon.colcon_core.executor.sequential:run_until_complete 'a5c_model_config' finished with '0'
+[39.550s] DEBUG:colcon.colcon_core.executor.sequential:closing loop
+[39.550s] DEBUG:colcon.colcon_core.executor.sequential:loop closed
+[39.550s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[39.554s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[39.554s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[39.554s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[39.566s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[39.567s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/local_setup.ps1'
+[39.568s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/_local_setup_util_ps1.py'
+[39.570s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/setup.ps1'
+[39.571s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/local_setup.sh'
+[39.571s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/_local_setup_util_sh.py'
+[39.572s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/setup.sh'
+[39.573s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/local_setup.bash'
+[39.573s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/setup.bash'
+[39.574s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/local_setup.zsh'
+[39.574s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/setup.zsh'

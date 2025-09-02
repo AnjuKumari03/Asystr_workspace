@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asystr2_interface/msg/LJointStatus.msg
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module msg {
+    struct LJointStatus {
+      boolean hard_fault_flag;
+
+      boolean usage_fault_flag;
+
+      boolean bus_fault;
+
+      boolean memory_management_fault;
+
+      boolean overvoltage_fault;
+
+      boolean undervoltage_fault;
+
+      boolean servo_can_communication_error_flag;
+
+      boolean data_can_communication_error_flag;
+    };
+  };
+};

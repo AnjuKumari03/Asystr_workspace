@@ -1,0 +1,21 @@
+# MoveGripper.action
+# Action definition for moving gripper
+
+# Define the goal message
+
+## command : {pregrasp, grasp, release, home}
+string command
+
+## Motor : {MotorA, MotorB}
+string motor
+
+## Part Size
+float64 size 
+---
+# Define the result message
+string fault_status
+
+string status
+---
+# Define the feedback message
+int32 feedback

@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asystr2_interface/msg/Pose.msg
+// generated code does not contain a copyright notice
+
+#include "asystr2_interface/msg/JointSpacePose.idl"
+#include "asystr2_interface/msg/TaskSpacePose.idl"
+
+module asystr2_interface {
+  module msg {
+    struct Pose {
+      string uid;
+
+      string tag;
+
+      string label;
+
+      asystr2_interface::msg::JointSpacePose joint_space_pose;
+
+      asystr2_interface::msg::TaskSpacePose task_space_pose;
+    };
+  };
+};

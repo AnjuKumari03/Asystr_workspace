@@ -1,0 +1,21 @@
+bool motion_done_flag
+JointStatus joint_1_status
+ExtendedJointStatus extended_joint_1_status
+JointStatus joint_2_status
+ExtendedJointStatus extended_joint_2_status
+LJointStatus ljoint_1_status
+ExtendedLJointStatus extended_ljoint_1_status
+
+JointStatus joint_3_status
+ExtendedJointStatus extended_joint_3_status
+JointStatus joint_4_status
+ExtendedJointStatus extended_joint_4_status
+LJointStatus ljoint_2_status
+ExtendedLJointStatus extended_ljoint_2_status
+
+JointStatus joint_5_status
+ExtendedJointStatus extended_joint_5_status
+JointStatus joint_6_status
+ExtendedJointStatus extended_joint_6_status
+LJointStatus ljoint_3_status
+ExtendedLJointStatus extended_ljoint_3_status

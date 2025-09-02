@@ -1,0 +1,81 @@
+[0.011s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config
+[0.085s] -- The C compiler identification is GNU 11.4.0
+[0.138s] -- The CXX compiler identification is GNU 11.4.0
+[0.144s] -- Detecting C compiler ABI info
+[0.209s] -- Detecting C compiler ABI info - done
+[0.215s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.215s] -- Detecting C compile features
+[0.216s] -- Detecting C compile features - done
+[0.218s] -- Detecting CXX compiler ABI info
+[0.269s] -- Detecting CXX compiler ABI info - done
+[0.273s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.273s] -- Detecting CXX compile features
+[0.274s] -- Detecting CXX compile features - done
+[0.275s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.391s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.471s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.474s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.478s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.487s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.495s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.517s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.518s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.589s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.613s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.639s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.646s] -- Looking for pthread.h
+[0.739s] -- Looking for pthread.h - found
+[0.739s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.837s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.839s] -- Found Threads: TRUE  
+[0.872s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.906s] -- Configuring done
+[0.908s] -- Generating done
+[0.909s] -- Build files have been written to: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config
+[0.914s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_models/a5c_model_config -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config
+[0.916s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config -- -j20 -l20
+[0.952s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config -- -j20 -l20
+[0.953s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config
+[0.963s] -- Install configuration: ""
+[0.963s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch
+[0.964s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/spawn_controllers.launch.py
+[0.964s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/moveit.rviz
+[0.964s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/a5c.launch.py
+[0.964s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/moveit_rviz.launch.py
+[0.964s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/setup_assistant.launch.py
+[0.964s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/demo.launch.py
+[0.964s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/warehouse_db.launch.py
+[0.965s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/static_virtual_joint_tfs.launch.py
+[0.965s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/rsp.launch.py
+[0.965s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/asystr_demo.launch.xml
+[0.965s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/launch/move_group.launch.py
+[0.965s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config
+[0.965s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/pilz_cartesian_limits.yaml
+[0.965s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/moveit.rviz
+[0.966s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/joint_limits.yaml
+[0.966s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/a5c_model.srdf
+[0.966s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/a5c_model.ros2_control.xacro
+[0.966s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/moveit_controllers.yaml
+[0.966s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/ros2_controllers.yaml
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/kinematics.yaml
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/pilz_industrial_motion_planner_planning.yaml
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/initial_positions.yaml
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/ompl_planning.yaml
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/config/a5c_model.urdf.xacro
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/.setup_assistant
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/ament_index/resource_index/package_run_dependencies/a5c_model_config
+[0.967s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/ament_index/resource_index/parent_prefix_path/a5c_model_config
+[0.968s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/environment/ament_prefix_path.sh
+[0.968s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/environment/ament_prefix_path.dsv
+[0.968s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/environment/path.sh
+[0.968s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/environment/path.dsv
+[0.968s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/local_setup.bash
+[0.968s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/local_setup.sh
+[0.968s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/local_setup.zsh
+[0.968s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/local_setup.dsv
+[0.968s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.dsv
+[0.969s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/ament_index/resource_index/packages/a5c_model_config
+[0.969s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/cmake/a5c_model_configConfig.cmake
+[0.969s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/cmake/a5c_model_configConfig-version.cmake
+[0.969s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model_config/share/a5c_model_config/package.xml
+[0.971s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config' returned '0': AMENT_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a5c_model:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a5c_model_config

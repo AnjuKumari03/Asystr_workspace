@@ -1,0 +1,54 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asystr2_interface/msg/ExtendedLJointStatus.msg
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module msg {
+    struct ExtendedLJointStatus {
+      boolean hardfault_forced_hard_fault_flag;
+
+      boolean hardfault_bus_fault_vec_table_flag;
+
+      boolean usagefault_div_by_zero_flag;
+
+      boolean usagefault_unaligned_access_flag;
+
+      boolean usagefault_no_coprocessor_flag;
+
+      boolean usagefault_invalid_pc_load_flag;
+
+      boolean usagefault_invalid_state_flag;
+
+      boolean usagefault_undefined_instruction_flag;
+
+      boolean busfault_valid_fault_address_flag;
+
+      boolean busfault_floating_point_lazy_state_flag;
+
+      boolean busfault_exception_entry_stack_flag;
+
+      boolean busfault_exception_return_unstack_flag;
+
+      boolean busfault_imprecise_data_bus_error_flag;
+
+      boolean busfault_precise_data_bus_error_flag;
+
+      boolean busfault_instruction_bus_error_flag;
+
+      boolean memfault_instruction_access_violation_flag;
+
+      boolean memfault_data_access_violation_flag;
+
+      boolean memfault_exception_return_unstack_flag;
+
+      boolean memfault_exception_entry_stack_flag;
+
+      boolean memfault_floating_point_lazy_state_flag;
+
+      boolean memfault_valid_fault_address_flag;
+
+      float motor_bus_voltage;
+    };
+  };
+};

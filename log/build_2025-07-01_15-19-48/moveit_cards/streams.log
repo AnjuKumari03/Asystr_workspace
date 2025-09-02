@@ -1,0 +1,128 @@
+[0.006s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards
+[0.072s] -- The C compiler identification is GNU 11.4.0
+[0.130s] -- The CXX compiler identification is GNU 11.4.0
+[0.134s] -- Detecting C compiler ABI info
+[0.209s] -- Detecting C compiler ABI info - done
+[0.219s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.219s] -- Detecting C compile features
+[0.220s] -- Detecting C compile features - done
+[0.223s] -- Detecting CXX compiler ABI info
+[0.310s] -- Detecting CXX compiler ABI info - done
+[0.314s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.314s] -- Detecting CXX compile features
+[0.314s] -- Detecting CXX compile features - done
+[0.316s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.442s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.495s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.517s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.520s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.524s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.530s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.538s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.560s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.561s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.631s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.664s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.695s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.701s] -- Looking for pthread.h
+[0.790s] -- Looking for pthread.h - found
+[0.791s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.882s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.883s] -- Found Threads: TRUE  
+[0.910s] -- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)
+[0.926s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.945s] -- Found parameter_traits: 0.4.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.951s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.952s] -- Found rclcpp_lifecycle: 16.0.12 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.964s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[1.044s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[1.089s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.208s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[1.211s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[1.218s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[1.234s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[1.246s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[1.261s] -- Found moveit_visual_tools: 4.1.2 (/opt/ros/humble/share/moveit_visual_tools/cmake)
+[1.288s] -- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+[1.291s] -- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[1.292s] -- Found OGRE
+[1.292s] --   static     : OFF
+[1.292s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[1.292s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.292s] --   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+[1.292s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[1.292s] -- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+[1.292s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.292s] -- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+[1.292s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.292s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.292s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.292s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.301s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[1.303s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[1.317s] -- Found X11: /usr/include   
+[1.317s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.381s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.381s] -- Looking for gethostbyname
+[1.475s] -- Looking for gethostbyname - found
+[1.475s] -- Looking for connect
+[1.567s] -- Looking for connect - found
+[1.567s] -- Looking for remove
+[1.646s] -- Looking for remove - found
+[1.646s] -- Looking for shmat
+[1.728s] -- Looking for shmat - found
+[1.728s] -- Looking for IceConnectionNumber in ICE
+[1.807s] -- Looking for IceConnectionNumber in ICE - found
+[1.898s] -- Configuring done
+[1.938s] -- Generating done
+[1.951s] -- Build files have been written to: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards
+[1.962s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards -DCMAKE_INSTALL_PREFIX=/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards
+[1.963s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards -- -j20 -l20
+[1.999s] [ 20%] [32mBuilding CXX object CMakeFiles/moveit_moveby_card.dir/src/moveit_moveby_card.cpp.o[0m
+[1.999s] [ 20%] [32mBuilding CXX object CMakeFiles/custom_script.dir/src/custom_script.cpp.o[0m
+[2.000s] [ 30%] [32mBuilding CXX object CMakeFiles/moveit_moveto_card.dir/src/moveit_moveto_card.cpp.o[0m
+[2.000s] [ 40%] [32mBuilding CXX object CMakeFiles/moveit_moveto_card_quaternion.dir/src/moveit_moveto_card_quaternion.cpp.o[0m
+[2.001s] [ 50%] [32mBuilding CXX object CMakeFiles/moveit_moveto_jspace.dir/src/moveit_moveto_jspace.cpp.o[0m
+[4.758s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards/src/moveit_moveto_jspace.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[4.758s] [01m[K/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards/src/moveit_moveto_jspace.cpp:85:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksuccess[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.758s]    85 |   bool [01;35m[Ksuccess[m[K =
+[4.758s]       |        [01;35m[K^~~~~~~[m[K
+[6.482s] [ 60%] [32m[1mLinking CXX executable moveit_moveto_card[0m
+[6.506s] [ 70%] [32m[1mLinking CXX executable moveit_moveto_card_quaternion[0m
+[6.573s] [ 80%] [32m[1mLinking CXX executable moveit_moveto_jspace[0m
+[6.678s] [ 80%] Built target moveit_moveto_card
+[6.699s] [ 80%] Built target moveit_moveto_card_quaternion
+[6.764s] [ 80%] Built target moveit_moveto_jspace
+[7.844s] [ 90%] [32m[1mLinking CXX executable custom_script[0m
+[7.978s] [100%] [32m[1mLinking CXX executable moveit_moveby_card[0m
+[8.156s] [100%] Built target custom_script
+[8.340s] [100%] Built target moveit_moveby_card
+[8.347s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards -- -j20 -l20
+[8.348s] Invoking command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards
+[8.353s] -- Install configuration: ""
+[8.353s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/moveit_moveto_card_quaternion
+[8.353s] -- Set runtime path of "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/moveit_moveto_card_quaternion" to ""
+[8.353s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/moveit_moveby_card
+[8.353s] -- Set runtime path of "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/moveit_moveby_card" to ""
+[8.353s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/moveit_moveto_card
+[8.353s] -- Set runtime path of "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/moveit_moveto_card" to ""
+[8.353s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/moveit_moveto_jspace
+[8.353s] -- Set runtime path of "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/moveit_moveto_jspace" to ""
+[8.354s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/custom_script
+[8.354s] -- Set runtime path of "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/lib/moveit_cards/custom_script" to ""
+[8.354s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/ament_index/resource_index/package_run_dependencies/moveit_cards
+[8.354s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/ament_index/resource_index/parent_prefix_path/moveit_cards
+[8.354s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/environment/ament_prefix_path.sh
+[8.354s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/environment/ament_prefix_path.dsv
+[8.354s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/environment/path.sh
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/environment/path.dsv
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/local_setup.bash
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/local_setup.sh
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/local_setup.zsh
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/local_setup.dsv
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.dsv
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/ament_index/resource_index/packages/moveit_cards
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/cmake/moveit_cardsConfig.cmake
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/cmake/moveit_cardsConfig-version.cmake
+[8.355s] -- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/moveit_cards/share/moveit_cards/package.xml
+[8.356s] Invoked command in '/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards

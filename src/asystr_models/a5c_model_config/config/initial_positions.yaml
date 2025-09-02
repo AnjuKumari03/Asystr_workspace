@@ -1,0 +1,9 @@
+# Default initial positions for a5c_model's ros2_control fake system
+
+initial_positions:
+  base_link_l1_joint: 0.0
+  l1_l2_joint: 0.0
+  l2_l3_joint: 0.0
+  l3_l4_joint: 0.0
+  l4_l5_joint: 0.0
+  l5_l6_joint: 0.0

@@ -1,0 +1,10 @@
+# ExecuteTherapy.action
+# Action definition for executing therapy behavior
+
+# Define the goal message
+---
+# Define the result message
+string status
+---
+# Define the feedback message
+float64 feedback

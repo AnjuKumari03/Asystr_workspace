@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from asystr2_interface/srv/CapturePose.srv
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "CapturePose.srv")
+    struct CapturePose_Request {
+      @verbatim (language="comment", text=
+        "Request Message")
+      string tag;
+    };
+    @verbatim (language="comment", text=
+      "Response Message")
+    struct CapturePose_Response {
+      string message;
+
+      boolean success;
+    };
+  };
+};

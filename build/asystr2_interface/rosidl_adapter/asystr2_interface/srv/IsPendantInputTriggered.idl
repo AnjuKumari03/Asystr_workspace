@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from asystr2_interface/srv/IsPendantInputTriggered.srv
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request message")
+    struct IsPendantInputTriggered_Request {
+      string pendant_button_name;
+    };
+    @verbatim (language="comment", text=
+      "Response message")
+    struct IsPendantInputTriggered_Response {
+      boolean success;
+    };
+  };
+};

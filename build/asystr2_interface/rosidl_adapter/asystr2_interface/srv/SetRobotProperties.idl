@@ -1,0 +1,112 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from asystr2_interface/srv/SetRobotProperties.srv
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "SetRobotProperties.srv")
+    struct SetRobotProperties_Request {
+      @verbatim (language="comment", text=
+        "Request message")
+      sequence<double> dh_parameters;
+
+      sequence<double> mass_parameters;
+
+      sequence<double> length_parameters;
+
+      @verbatim (language="comment", text=
+        "Unit: m/s^2")
+      double gravity_parameter;
+
+      double min_j1;
+
+      double max_j1;
+
+      double vel_limit_j1;
+
+      double acc_limit_j1;
+
+      double jerk_limit_j1;
+
+      double min_j2;
+
+      double max_j2;
+
+      double vel_limit_j2;
+
+      double acc_limit_j2;
+
+      double jerk_limit_j2;
+
+      double min_j3;
+
+      double max_j3;
+
+      double vel_limit_j3;
+
+      double acc_limit_j3;
+
+      double jerk_limit_j3;
+
+      double min_j4;
+
+      double max_j4;
+
+      double vel_limit_j4;
+
+      double acc_limit_j4;
+
+      double jerk_limit_j4;
+
+      double min_j5;
+
+      double max_j5;
+
+      double vel_limit_j5;
+
+      double acc_limit_j5;
+
+      double jerk_limit_j5;
+
+      double min_j6;
+
+      double max_j6;
+
+      double vel_limit_j6;
+
+      double acc_limit_j6;
+
+      double jerk_limit_j6;
+
+      double min_x;
+
+      double max_x;
+
+      double min_y;
+
+      double max_y;
+
+      double min_z;
+
+      double max_z;
+
+      double max_end_effector_vel;
+
+      double max_end_effector_acc;
+
+      double max_end_effector_jerk;
+
+      double min_radius;
+
+      double max_radius;
+    };
+    @verbatim (language="comment", text=
+      "No response message needed" "\n"
+      "Empty response")
+    struct SetRobotProperties_Response {
+      uint8 structure_needs_at_least_one_member;
+    };
+  };
+};

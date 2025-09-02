@@ -1,0 +1,24 @@
+-- Install configuration: ""
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//worlds
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//worlds/laboratory_world.world
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//models
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//launch
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//launch/laboratory_world.launch.py
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//config
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//config/equipment_positions.yaml
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation//urdf
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/ament_index/resource_index/package_run_dependencies/laboratory_simulation
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/ament_index/resource_index/parent_prefix_path/laboratory_simulation
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/environment/ament_prefix_path.sh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/environment/path.sh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/environment/path.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/local_setup.bash
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/local_setup.sh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/local_setup.zsh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/local_setup.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/ament_index/resource_index/packages/laboratory_simulation
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/cmake/laboratory_simulationConfig.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/cmake/laboratory_simulationConfig-version.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/laboratory_simulation/share/laboratory_simulation/package.xml

@@ -1,0 +1,42 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/MoveActuator.action
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module action {
+    @verbatim (language="comment", text=
+      "MoveSGLGripper.action" "\n"
+      "Action definition for moving gripper")
+    struct MoveActuator_Goal {
+      @verbatim (language="comment", text=
+        "Define the goal message" "\n"
+        "type : {motion, home}")
+      string type;
+
+      @verbatim (language="comment", text=
+        "Motor : {MotorA, MotorB}")
+      string motor;
+
+      @verbatim (language="comment", text=
+        "rate value")
+      int32 rate;
+
+      @verbatim (language="comment", text=
+        "range value")
+      double position;
+    };
+    @verbatim (language="comment", text=
+      "Define the result message")
+    struct MoveActuator_Result {
+      string status;
+
+      double absolute_position;
+    };
+    @verbatim (language="comment", text=
+      "Define the feedback message")
+    struct MoveActuator_Feedback {
+      double feedback;
+    };
+  };
+};

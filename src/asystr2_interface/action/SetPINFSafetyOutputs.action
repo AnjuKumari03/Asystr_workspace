@@ -1,0 +1,5 @@
+PINFSafetyOutput pinf_safety_output
+---
+bool success
+---
+bool feedback

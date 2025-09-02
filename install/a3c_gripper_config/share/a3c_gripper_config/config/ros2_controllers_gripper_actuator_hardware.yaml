@@ -1,0 +1,42 @@
+# This config file is used by ros2_control - HARDWARE VERSION
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+    
+    a3c_robot_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    
+    gripper_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    # UNCOMMENT these lines:
+    #joint_state_broadcaster:
+      #type: joint_state_broadcaster/JointStateBroadcaster
+    
+
+
+a3c_robot_arm_controller:
+  ros__parameters:
+    joints:
+      - base_link_l1_joint
+      - l1_l2_joint
+      - l2_l3_joint
+      - l3_l4_joint
+      - l4_l5_joint
+      - l5_l6_joint
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+
+gripper_controller:
+  ros__parameters:
+    joints:
+      - finger1_joint
+      - finger2_joint
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity

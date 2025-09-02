@@ -1,0 +1,19 @@
+# Only the serial chain gets KDL solver
+a3c_robot_arm:
+  kinematics_solver: kdl_kinematics_plugin/KDLKinematicsPlugin
+  kinematics_solver_search_resolution: 0.0000000000000000001
+  kinematics_solver_timeout:  0.0000000000000000001
+  #kinematics_solver_attempts: 6
+  #position_only_ik: false
+  #solve_type: Speed
+
+# # Gripper doesn't need kinematics solver (it's just 2 simple joints)
+# gripper:
+#   kinematics_solver: kdl_kinematics_plugin/KDLKinematicsPlugin
+#   kinematics_solver_search_resolution: 0.005
+#   kinematics_solver_timeout: 0.005
+#   kinematics_solver_attempts: 3
+
+# Full robot would need a different solver or no solver
+# full_robot:
+#   # No kinematics solver - use joint space planning only

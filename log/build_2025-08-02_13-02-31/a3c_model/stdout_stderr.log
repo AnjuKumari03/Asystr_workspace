@@ -1,0 +1,54 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/a3c_model
+-- Install configuration: ""
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/urdf
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/urdf/a3c_model.urdf.xacro
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/launch
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/launch/display.launch.xml
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/rviz
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/rviz/a3c_model.rviz
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/l3.dae
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/l1.dae
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/l4.dae
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/legacy
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/legacy/base_link.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/legacy/l3.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/legacy/l5.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/legacy/l2.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/legacy/l4.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/legacy/l6.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/legacy/l1.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/base_link.dae
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/l5.dae
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/l6.dae
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/visual/l2.dae
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/collision
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/collision/l5_collision.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/collision/l6_collision.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/collision/l4_collision.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/collision/l3_collision.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/collision/base_link_collision.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/collision/l2_collision.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/a3c/collision/l1_collision.stl
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/ament_index/resource_index/package_run_dependencies/a3c_model
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/ament_index/resource_index/parent_prefix_path/a3c_model
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/environment/ament_prefix_path.sh
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/environment/ament_prefix_path.dsv
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/environment/path.sh
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/environment/path.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/local_setup.bash
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/local_setup.sh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/local_setup.zsh
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/local_setup.dsv
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/ament_index/resource_index/packages/a3c_model
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/cmake/a3c_modelConfig.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/cmake/a3c_modelConfig-version.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/a3c_model/share/a3c_model/package.xml

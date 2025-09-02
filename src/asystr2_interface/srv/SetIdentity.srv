@@ -1,0 +1,6 @@
+#SetIdentity.srv
+string uid
+string tag
+---
+bool success
+string message

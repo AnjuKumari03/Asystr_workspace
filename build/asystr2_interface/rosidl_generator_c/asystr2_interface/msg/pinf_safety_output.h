@@ -1,0 +1,12 @@
+// generated from rosidl_generator_c/resource/idl.h.em
+// with input from asystr2_interface:msg/PINFSafetyOutput.idl
+// generated code does not contain a copyright notice
+
+#ifndef ASYSTR2_INTERFACE__MSG__PINF_SAFETY_OUTPUT_H_
+#define ASYSTR2_INTERFACE__MSG__PINF_SAFETY_OUTPUT_H_
+
+#include "asystr2_interface/msg/detail/pinf_safety_output__struct.h"
+#include "asystr2_interface/msg/detail/pinf_safety_output__functions.h"
+#include "asystr2_interface/msg/detail/pinf_safety_output__type_support.h"
+
+#endif  // ASYSTR2_INTERFACE__MSG__PINF_SAFETY_OUTPUT_H_

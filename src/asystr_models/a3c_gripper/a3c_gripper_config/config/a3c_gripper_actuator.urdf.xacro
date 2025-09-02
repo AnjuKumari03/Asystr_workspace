@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="a3c_gripper_actuator">
+    <xacro:arg name="initial_positions_file" default="initial_positions_gripper_actuator.yaml" />
+
+    <!-- Import original a3c_model urdf file -->
+    <xacro:include filename="$(find a3c_model)/urdf/a3c_model.urdf.xacro" />
+
+    <!-- Import new gripper-actuator urdf file -->
+    <xacro:include filename="$(find a3c_gripper_config)/urdf/gripper_actuator.urdf.xacro" />
+    
+    <xacro:include filename="$(find a3c_gripper_config)/urdf/table.urdf.xacro" />
+    <!--<xacro:include filename="$(find a3c_gripper_config)/urdf/substrate_station.urdf.xacro" /> -->
+
+    <!-- Import control_xacro -->
+    <xacro:include filename="a3c_gripper_actuator.ros2_control.xacro" />
+
+    <xacro:a3c_gripper_actuator_ros2_control name="FakeSystem" initial_positions_file="$(arg initial_positions_file)"/>
+
+</robot>

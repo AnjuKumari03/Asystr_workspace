@@ -1,0 +1,6 @@
+# GenerateMoveitTrajectory.srv
+
+# Request message
+---
+# Response message
+bool success

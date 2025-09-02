@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<robot name="a3c_model" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <!--Macro function for link parameters-->
+    <xacro:macro name="link_temp" params="name xyz rpy mass ixx iyy izz ixy ixz iyz">
+        <link name="${name}">
+            <!--Visual link parameters-->
+            <visual>
+                <geometry>
+                    <mesh filename="package://a3c_model/a3c/visual/${name}.dae" />
+                </geometry>
+                <origin xyz="${xyz}" rpy="${rpy}" />
+            </visual>
+
+            <!--Collision link parameters-->
+            <collision>
+                <geometry>
+                    <mesh filename="package://a3c_model/a3c/collision/${name}_collision.stl" />
+                </geometry>
+                <origin xyz="${xyz}" rpy="${rpy}" />
+            </collision>
+
+            <!--Inertial link parameters-->
+            <inertial>
+                <origin xyz="${xyz}" rpy="${rpy}" />
+                <mass value="${mass}" />
+                <inertia ixx="${ixx}" ixy="${ixy}" ixz="${ixz}" 
+                         iyy="${iyy}" iyz="${iyz}"
+                         izz="${izz}" />
+            </inertial>
+        </link>
+    </xacro:macro>
+
+    <!--Macro function for joint parameters-->
+    <xacro:macro name="joint_temp" params="parent child xyz rpy lower_lim upper_lim">
+        <joint name="${parent}_${child}_joint" type="revolute" >
+            <parent link="${parent}" />
+            <child link="${child}" />
+            <origin xyz="${xyz}" rpy="${rpy}" />
+            <axis xyz="0.0 0.0 1.0" />
+            <limit lower="${lower_lim}" upper="${upper_lim}" velocity="100.0" effort="100.0"/>
+        </joint>
+    </xacro:macro>
+
+    <!--base_link: link parameters-->
+    <xacro:link_temp name="base_link" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" 
+                     mass="0.1" ixx="0.03" iyy="0.03" izz="0.03" 
+                     ixy="0.0" ixz="0.0" iyz="0.0"/>
+    <!--base_link and l1: joint parameters-->
+    <xacro:joint_temp parent="base_link" child="l1" xyz="0.0 0.0 0.1915" rpy="0.0 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l1: link parameters-->
+    <xacro:link_temp name="l1" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" 
+                     mass="5.1" ixx="30498.55e-6" iyy="18651.95e-6" izz="18651.95e-6"
+                     ixy="-7.99e-6" ixz="-10.33e-6" iyz="-10913.84e-6" />
+    <!--l1 and l2: joint parameters-->
+    <xacro:joint_temp parent="l1" child="l2" xyz="0.0 0.1405 0.0" rpy="-${pi / 2.0} -${pi / 2.0} 0.0 " lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l2: link parameters-->
+    <xacro:link_temp name="l2" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" 
+                     mass="1.36" ixx="1658.64e-6" iyy="13069.00e-6" izz="14101.00e-6" 
+                     ixy="0.0" ixz="-39.96e-6" iyz="0.0" />
+    <!--l2 and l3: joint parameters-->
+    <xacro:joint_temp parent="l2" child="l3" xyz="0.230 0.0 -0.1415" rpy=" 0.0 0.0 ${pi / 2.0}" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l3: link parameters-->
+    <xacro:link_temp name="l3" xyz="0.0 0.0 0.0" rpy="0.0 0.0 -${pi / 2.0}" 
+                     mass="3.32" ixx="17921.00e-6" iyy="11307.00e-6" izz="10111.00e-6" 
+                     ixy="19.58e-6" ixz="25.03e-6" iyz="-6255.00e-6" />
+    <!--l3 and l4: joint parameters-->
+    <xacro:joint_temp parent="l3" child="l4" xyz="0.0 -0.230 0.0" rpy="${pi / 2.0} 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l4: link parameters-->
+    <xacro:link_temp name="l4" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" 
+                     mass="0.51" ixx="1041.6e-6" iyy="1147.00e-6" izz="490.06e-6" 
+                     ixy="0.633e-6" ixz="1.694e-6" iyz="-126.61e-6" />
+    <!--l4 and l5: joint parameters-->
+    <xacro:joint_temp parent="l4" child="l5" xyz="0.0 0.1635 0.0" rpy="-${pi / 2.0} 0.0 0.0" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l5: link parameters-->
+    <xacro:link_temp name="l5" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" 
+                     mass="2.49" ixx="12154.00e-6" iyy="7124.00e-6" izz="7121.00e-6" 
+                     ixy="-16.3e-6" ixz="13.5e-6" iyz="4268.00e-6" />
+    <!--l5 and l6: joint parameters-->
+    <xacro:joint_temp parent="l5" child="l6" xyz="0.0 -0.1665 0.0" rpy="${pi / 2.0} -${pi / 2.0} 0.0" lower_lim="-${pi}" upper_lim="${pi}" />
+
+    <!--l6: link parameters-->
+    <xacro:link_temp name="l6" xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" 
+                     mass="0.5" ixx="352.79e-6" iyy="341.52e-6" izz="518.42e-6" 
+                     ixy="0.031e-6" ixz="0.726e-6" iyz="-17.24e-6" />
+</robot>

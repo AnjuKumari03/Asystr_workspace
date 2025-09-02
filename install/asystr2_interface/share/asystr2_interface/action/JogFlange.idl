@@ -1,0 +1,38 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/JogFlange.action
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module action {
+    @verbatim (language="comment", text=
+      "JogFlange.action" "\n"
+      "Action definition for jogging flange")
+    struct JogFlange_Goal {
+      @verbatim (language="comment", text=
+        "Define the goal message" "\n"
+        "rate : {Fine, Coarse}")
+      int32 step_type;
+
+      @verbatim (language="comment", text=
+        "axis : {x,y,z}")
+      int32 axis;
+
+      @verbatim (language="comment", text=
+        "direction : {Positive_direction, Negative_direction}")
+      int32 direction;
+
+      int32 jogtype;
+    };
+    @verbatim (language="comment", text=
+      "Define the result message")
+    struct JogFlange_Result {
+      string status;
+    };
+    @verbatim (language="comment", text=
+      "Define the feedback message")
+    struct JogFlange_Feedback {
+      double current_position;
+    };
+  };
+};

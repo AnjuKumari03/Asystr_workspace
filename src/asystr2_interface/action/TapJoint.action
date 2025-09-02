@@ -1,0 +1,7 @@
+int32 joint_number
+float32 tap_angle
+---
+bool success
+float32 joint_angle
+---
+float32 joint_angle

@@ -1,0 +1,17 @@
+from asystr2_interface.srv._capture_pose import CapturePose  # noqa: F401
+from asystr2_interface.srv._config_pinf_digital_input_output import ConfigPINFDigitalInputOutput  # noqa: F401
+from asystr2_interface.srv._config_tinf_digital_input_output import ConfigTINFDigitalInputOutput  # noqa: F401
+from asystr2_interface.srv._enable_pinf_digital_input_output import EnablePINFDigitalInputOutput  # noqa: F401
+from asystr2_interface.srv._enable_tinf_digital_input_output import EnableTINFDigitalInputOutput  # noqa: F401
+from asystr2_interface.srv._generate_trajectory import GenerateTrajectory  # noqa: F401
+from asystr2_interface.srv._get_robot_properties import GetRobotProperties  # noqa: F401
+from asystr2_interface.srv._get_transform import GetTransform  # noqa: F401
+from asystr2_interface.srv._is_pendant_input_triggered import IsPendantInputTriggered  # noqa: F401
+from asystr2_interface.srv._is_pinf_digital_input_triggered import IsPINFDigitalInputTriggered  # noqa: F401
+from asystr2_interface.srv._is_pinf_safety_input_triggered import IsPINFSafetyInputTriggered  # noqa: F401
+from asystr2_interface.srv._is_tinf_digital_input_triggered import IsTINFDigitalInputTriggered  # noqa: F401
+from asystr2_interface.srv._modify_pose import ModifyPose  # noqa: F401
+from asystr2_interface.srv._plan_flange_motion import PlanFlangeMotion  # noqa: F401
+from asystr2_interface.srv._plan_joints_motion import PlanJointsMotion  # noqa: F401
+from asystr2_interface.srv._reset_error_flags import ResetErrorFlags  # noqa: F401
+from asystr2_interface.srv._set_robot_properties import SetRobotProperties  # noqa: F401

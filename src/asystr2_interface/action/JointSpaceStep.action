@@ -1,0 +1,10 @@
+
+# goal definition
+uint8 joint_number
+Angle step_size
+
+---
+# result definition
+bool success
+
+---

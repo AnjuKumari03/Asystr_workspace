@@ -1,0 +1,13 @@
+#SetTaskSpaceLimits.srv
+float32 positive_x_limit
+float32 negative_x_limit
+float32 positive_y_limit
+float32 negative_y_limit
+float32 positive_z_limit
+float32 negative_z_limit
+float8  max_end_effector_velocity
+float8 max_end_effector_acceleration
+float8 max_end_effector_jerk
+---
+bool success
+string message

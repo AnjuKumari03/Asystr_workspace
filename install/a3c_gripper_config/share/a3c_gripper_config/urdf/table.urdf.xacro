@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+
+<robot name="table" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link
+    name="table_base_link">
+    <inertial>
+      <origin
+        xyz="1.95169776612603E-16 2.35252424349554E-17 0.029765998150836"
+        rpy="0 0 0" />
+      <mass
+        value="82.4838074034722" />
+      <inertia
+        ixx="9.91504143660602"
+        ixy="1.18720044053862E-15"
+        ixz="-6.94222385025148E-17"
+        iyy="9.91504143660602"
+        iyz="3.17801170365851E-17"
+        izz="19.7790519125246" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://a3c_description/meshes/Table/table_base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://a3c_description/meshes/Table/table_base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="base_to_table" type="fixed">
+    <parent link="base_link"/>
+    <child link="table_base_link"/>
+    <origin xyz="0.0 0.0 -0.0005" rpy="1.57 0 0"/>
+  </joint>
+  
+</robot>

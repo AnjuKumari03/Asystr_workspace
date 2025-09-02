@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/MoveHifu.action
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module action {
+    @verbatim (language="comment", text=
+      "MoveHifu.action" "\n"
+      "Action definition for moving HIFU tool")
+    struct MoveHifu_Goal {
+      @verbatim (language="comment", text=
+        "Define the goal message" "\n"
+        "actuator_state : {lt_rotr_max, lt_rotr_min, rt_rotr_max, rt_rotr_min, lt_linr_max, lt_linr_min, rt_linr_max, rt_linr_min}")
+      string actuator_state;
+    };
+    @verbatim (language="comment", text=
+      "Define the result message")
+    struct MoveHifu_Result {
+      string status;
+    };
+    @verbatim (language="comment", text=
+      "Define the feedback message")
+    struct MoveHifu_Feedback {
+      double feedback;
+    };
+  };
+};

@@ -1,0 +1,8 @@
+# CapturePose.srv
+
+# Request Message
+string tag
+---
+# Response Message
+string message
+bool success

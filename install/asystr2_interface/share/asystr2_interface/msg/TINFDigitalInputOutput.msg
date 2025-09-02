@@ -1,0 +1,8 @@
+bool digital_input_output_1
+bool digital_input_output_2
+bool digital_input_output_3
+bool digital_input_output_4
+bool digital_input_output_5
+bool digital_input_output_6
+bool digital_input_output_7
+bool digital_input_output_8

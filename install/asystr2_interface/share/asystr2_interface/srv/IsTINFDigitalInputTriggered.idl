@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from asystr2_interface/srv/IsTINFDigitalInputTriggered.srv
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request message")
+    struct IsTINFDigitalInputTriggered_Request {
+      string digital_input_pin;
+
+      string digital_input_pin_state;
+    };
+    @verbatim (language="comment", text=
+      "Response message")
+    struct IsTINFDigitalInputTriggered_Response {
+      boolean success;
+    };
+  };
+};

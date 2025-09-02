@@ -1,0 +1,80 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)
+-- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)
+-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found tf2: 0.25.15 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_geometry_msgs: 0.25.15 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found asystr2_interface: 1.0.0 (/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr2_interface/share/asystr2_interface/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_gui/include>
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/asystr_gui
+[  1%] [34m[1mAutomatic UIC for target asystr_gui[0m
+[  1%] Built target asystr_gui_autogen
+[35m[1mConsolidate compiler generated dependencies of target asystr_gui[0m
+[  3%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtAttribute.cpp.o[0m
+[  4%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtIdentity.cpp.o[0m
+[  6%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtFeature.cpp.o[0m
+[  7%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtState.cpp.o[0m
+[  9%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtEntity.cpp.o[0m
+[ 10%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Feature.cpp.o[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Attribute.cpp.o[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/State.cpp.o[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Identity.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtActivity.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Entity.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/View/QtProperties.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Properties.cpp.o[0m
+[ 23%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Classes/DNA/Activity.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/JogActionClient.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/Objects/Main.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/ExecuteTrajClient.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/PoseCaptureService.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/ModifyPoseClient.cpp.o[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/src/GenerateTrajectoryClient.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtAttribute.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtFeature.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtActivity.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtIdentity.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/asystr_gui/View/moc_QtEntity.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/asystr_gui.dir/include/moc_JogActionClient.cpp.o[0m
+[ 43%] [32m[1mLinking CXX executable asystr_gui[0m
+[100%] Built target asystr_gui
+-- Install configuration: ""
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/asystr_gui/asystr_gui
+-- Set runtime path of "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/lib/asystr_gui/asystr_gui" to ""
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/package_run_dependencies/asystr_gui
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/parent_prefix_path/asystr_gui
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/ament_prefix_path.sh
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/ament_prefix_path.dsv
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/path.sh
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/environment/path.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.bash
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.sh
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.zsh
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/local_setup.dsv
+-- Installing: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.dsv
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/ament_index/resource_index/packages/asystr_gui
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/asystr_guiConfig.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/cmake/asystr_guiConfig-version.cmake
+-- Up-to-date: /home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/install/asystr_gui/share/asystr_gui/package.xml

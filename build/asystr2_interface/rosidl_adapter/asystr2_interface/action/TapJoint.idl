@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from asystr2_interface/action/TapJoint.action
+// generated code does not contain a copyright notice
+
+
+module asystr2_interface {
+  module action {
+    struct TapJoint_Goal {
+      int32 joint_number;
+
+      float tap_angle;
+    };
+    struct TapJoint_Result {
+      boolean success;
+
+      float joint_angle;
+    };
+    struct TapJoint_Feedback {
+      float joint_angle;
+    };
+  };
+};

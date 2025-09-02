@@ -1,0 +1,21 @@
+# MoveIt uses this configuration for controller management
+
+moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+
+moveit_simple_controller_manager:
+  controller_names:
+    - a3c_robot_arm_controller
+
+  a3c_robot_arm_controller:
+    type: FollowJointTrajectory
+    action_ns: follow_joint_trajectory
+    default: true
+    joints:
+      - base_link_l1_joint
+      - l1_l2_joint
+      - l2_l3_joint
+      - l3_l4_joint
+      - l4_l5_joint
+      - l5_l6_joint
+    action_ns: follow_joint_trajectory
+    default: true

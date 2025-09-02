@@ -1,0 +1,115 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-fc5b484a8c5cc961752e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "moveit_cards",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "custom_script::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-custom_script-07c4b64d137692a510bc.json",
+					"name" : "custom_script",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_cards_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_cards_uninstall-6f32cb88b781f7303989.json",
+					"name" : "moveit_cards_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_moveby_card::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_moveby_card-73d647e28bc68337bfaa.json",
+					"name" : "moveit_moveby_card",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_moveto_card::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_moveto_card-583d24f20697b5528deb.json",
+					"name" : "moveit_moveto_card",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_moveto_card_quaternion::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_moveto_card_quaternion-7a41e2be3733c11a8a57.json",
+					"name" : "moveit_moveto_card_quaternion",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_moveto_jspace::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_moveto_jspace-4fb39450c0ffd98450e5.json",
+					"name" : "moveit_moveto_jspace",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-126140658cb0e52bc32f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/build/moveit_cards",
+		"source" : "/home/milab-ubuntu/asystr_userspace/Asystr2_usr_ws/src/asystr_moveit2/moveit_cards"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

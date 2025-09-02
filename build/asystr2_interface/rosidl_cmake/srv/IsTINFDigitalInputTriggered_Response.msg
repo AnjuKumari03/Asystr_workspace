@@ -1,0 +1,3 @@
+
+# Response message
+bool success

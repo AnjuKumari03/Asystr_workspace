@@ -1,0 +1,10 @@
+string axis
+string tap_type
+string frame
+float32 distance
+---
+# Define the result message
+bool success
+---
+# Define the feedback message
+float64 current_position

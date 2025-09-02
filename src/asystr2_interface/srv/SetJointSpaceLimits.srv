@@ -1,0 +1,9 @@
+#GetJointSpaceLimits
+float16 joint_angle_positive_limit
+float16 joint_angle_negative_limit
+float8 max_joint_velocity
+float8 max_joint_acceleration
+float8 max_joint_jerk
+---
+bool success
+string message

@@ -1,0 +1,107 @@
+<?xml version="1.0"?>
+<robot name="gripper" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <!-- Gripper Base Link -->
+    <link name="gripper_base_link">
+        <visual>
+            <geometry>
+                <box size="0.08 0.12 0.06"/>
+            </geometry>
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+            <material name="gripper_material">
+                <color rgba="0.7 0.7 0.7 1.0"/>
+            </material>
+        </visual>
+        <collision>
+            <geometry>
+                <box size="0.08 0.12 0.06"/>
+            </geometry>
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+        </collision>
+        <inertial>
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+            <mass value="0.2"/>
+            <inertia ixx="0.0001" ixy="0.0" ixz="0.0" 
+                     iyy="0.0001" iyz="0.0" 
+                     izz="0.0001"/>
+        </inertial>
+    </link>
+
+    <!-- Left Jaw Link -->
+    <link name="gripper_left_jaw">
+        <visual>
+            <geometry>
+                <box size="0.01 0.05 0.02"/>
+            </geometry>
+            <origin xyz="0.0 -0.025 0.0" rpy="0.0 0.0 0.0"/>
+            <material name="jaw_material">
+                <color rgba="0.5 0.5 0.5 1.0"/>
+            </material>
+        </visual>
+        <collision>
+            <geometry>
+                <box size="0.01 0.06 0.02"/>
+            </geometry>
+            <origin xyz="0.0 -0.025 0.0" rpy="0.0 0.0 0.0"/>
+        </collision>
+        <inertial>
+            <origin xyz="0.0 -0.025 0.0" rpy="0.0 0.0 0.0"/>
+            <mass value="0.05"/>
+            <inertia ixx="0.00001" ixy="0.0" ixz="0.0" 
+                     iyy="0.00001" iyz="0.0" 
+                     izz="0.00001"/>
+        </inertial>
+    </link>
+
+    <!-- Right Jaw Link -->
+    <link name="gripper_right_jaw">
+        <visual>
+            <geometry>
+                <box size="0.01 0.05 0.02"/>
+            </geometry>
+            <origin xyz="0.0 -0.025 0.0" rpy="0.0 0.0 0.0"/>
+            <material name="jaw_material">
+                <color rgba="0.5 0.5 0.5 1.0"/>
+            </material>
+        </visual>
+        <collision>
+            <geometry>
+                <box size="0.01 0.06 0.02"/>
+            </geometry>
+            <origin xyz="0.0 -0.025 0.0" rpy="0.0 0.0 0.0"/>
+        </collision>
+        <inertial>
+            <origin xyz="0.0 -0.025 0.0" rpy="0.0 0.0 0.0"/>
+            <mass value="0.05"/>
+            <inertia ixx="0.00001" ixy="0.0" ixz="0.0" 
+                     iyy="0.00001" iyz="0.0" 
+                     izz="0.00001"/>
+        </inertial>
+    </link>
+
+    <!-- Joint from l6 to gripper base -->
+    <joint name="l6_gripper_base_joint" type="fixed">
+        <parent link="l6"/>
+        <child link="gripper_base_link"/>
+        <origin xyz="-0.02 0.0 0.0" rpy="0.0 0.0 -1.57"/>
+    </joint>
+
+    <!-- Left jaw prismatic joint (moves in +X direction) -->
+    <joint name="gripper_left_jaw_joint" type="prismatic">
+        <parent link="gripper_base_link"/>
+        <child link="gripper_left_jaw"/>
+        <origin xyz="0.0125 -0.04 0.0" rpy="0.0 0.0 0.0"/>
+        <axis xyz="1.0 0.0 0.0"/>
+        <limit lower="0.0" upper="0.0125" velocity="0.1" effort="10.0"/>
+    </joint>
+
+    <!-- Right jaw prismatic joint (moves in -X direction) -->
+    <joint name="gripper_right_jaw_joint" type="prismatic">
+        <parent link="gripper_base_link"/>
+        <child link="gripper_right_jaw"/>
+        <origin xyz="-0.0125 -0.04 0.0" rpy="0.0 0.0 0.0"/>
+        <axis xyz="-1.0 0.0 0.0"/>
+        <limit lower="0.0" upper="0.0125" velocity="0.1" effort="10.0"/>
+    </joint>
+
+</robot>
